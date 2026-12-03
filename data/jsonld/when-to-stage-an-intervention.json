@@ -1,0 +1,64 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How is this different from the 18 question assessment?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The assessment measures what has been happening with the person you are worried about. This checklist measures whether your family is in a position to hold a structured conversation. A situation can be serious and still not call for an intervention this month, and a less severe one can be exactly the right moment. They answer different questions."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How is my result calculated?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "It counts how many signals you answered yes to, out of ten, and places that in one of four ranges. It is a straightforward count of things you told me. It is not a clinical or diagnostic measure, and there is no validated research instrument behind it."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do some signals matter more than others?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Signals 7 and 8 carry more weight than the rest. A family that cannot agree, or that has nothing concrete to offer on the day, tends to struggle no matter how serious the situation is. If those two are blank, they are usually the place to start."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What if I score low but I am still worried?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "A low count does not mean nothing is wrong. It usually means an intervention is not the tool for this month, and that something else comes first. The result page suggests what."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is this confidential?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Your answers are stored in your own browser on your own device. They are not sent to me, and I cannot see them unless you choose to share them."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Will someone call me after I use this?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Only if you ask. There is no form to complete in order to see your result, and I do not receive your answers."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does an intervention actually work?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No interventionist can promise an outcome, and I would distrust anyone who told you otherwise. What preparation buys you is a better run attempt, a family speaking with one voice, and a clear next step ready if the answer is yes. A first refusal is also common and it is rarely the end."
+        }
+      }
+    ]
+  }
+]

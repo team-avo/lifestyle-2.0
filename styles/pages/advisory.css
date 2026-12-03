@@ -1,0 +1,157 @@
+/* Advisory page. Sizes and breakpoints (1024 / 767) taken from the live page. */
+.ad-hero {
+  background-position: 0 -496px;
+}
+.ad-services {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 100px max(100px, calc((100% - 1360px) / 2));
+  background: #f1f9f4;
+  text-align: center;
+}
+.ad-services .copy-lg {
+  max-width: 59%;
+}
+.ad-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  width: 100%;
+  margin: 50px 0 40px;
+  text-align: left;
+}
+.ad-card {
+  padding: 20px 20px 40px;
+  border-radius: 20px;
+  background: #fff;
+  transition: transform 0.4s;
+}
+.ad-card:hover {
+  transform: translateY(-5px);
+}
+.ad-card img {
+  display: block;
+  width: 100%;
+  margin-bottom: 38px;
+  border-radius: 15px;
+}
+.ad-card h3 {
+  margin-bottom: 12px;
+  padding: 0 20px;
+  color: #333;
+  font-family: var(--font-lora), sans-serif;
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 32px;
+}
+.ad-card p {
+  margin: 0;
+  padding: 0 20px;
+  color: #333;
+  font-family: var(--font-open-sans), sans-serif;
+  font-size: 18px;
+  line-height: 32px;
+}
+
+.ad-framework {
+  padding: 0 0 100px;
+  background: #f1f9f4;
+}
+.ad-panel {
+  position: relative;
+  max-width: 1360px;
+  margin: 0 auto;
+  padding: 100px;
+  border-radius: 20px;
+  background: linear-gradient(107deg, rgb(49 67 77 / 82%) 50%, rgb(121 143 128 / 82%) 100%);
+  color: #fff;
+}
+.ad-panel-title {
+  margin: 20px 0;
+  font-family: var(--font-lora), sans-serif;
+  font-size: 52px;
+  font-weight: 600;
+  line-height: 55px;
+}
+.ad-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  margin-top: 20px;
+  padding: 30px;
+  border: 1px solid rgba(146, 146, 146, 0.34);
+  border-radius: 10px;
+}
+.ad-row h4 {
+  font-family: var(--font-lora), sans-serif;
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 32px;
+}
+.ad-row p {
+  margin: 0;
+  font-family: var(--font-open-sans), sans-serif;
+  font-size: 18px;
+  line-height: 32px;
+}
+
+@media (max-width: 1024px) {
+  .ad-hero {
+    background-position: 0 0;
+  }
+  .ad-services {
+    padding: 60px 0 90px;
+  }
+  .ad-card img {
+    margin-bottom: 16px;
+  }
+  .ad-card h3 {
+    font-size: 20px;
+    line-height: 30px;
+  }
+  .ad-card p {
+    font-size: 16px;
+    line-height: 25px;
+  }
+}
+@media (max-width: 767px) {
+  .ad-services {
+    align-items: flex-start;
+    padding: 40px 15px 70px;
+    text-align: left;
+  }
+  .ad-services > .pill {
+    align-self: center;
+  }
+  .pg-advisory .title-xl,
+  .ad-panel-title,
+  .ad-row h4 {
+    font-size: 25px;
+    line-height: 30px;
+  }
+  .ad-services .copy-lg {
+    max-width: none;
+    font-size: 16px;
+    line-height: 30px;
+  }
+  /* Live keeps three 107px-wide columns here, which is unreadable. Stacked instead. */
+  .ad-cards {
+    grid-template-columns: 1fr;
+    margin-top: 20px;
+  }
+  .ad-card h3,
+  .ad-card p {
+    padding: 0;
+  }
+  .ad-framework {
+    padding: 0;
+  }
+  .ad-panel {
+    padding: 50px 15px;
+    border-radius: 0;
+  }
+  .ad-row {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+}

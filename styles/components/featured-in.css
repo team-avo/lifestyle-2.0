@@ -1,0 +1,132 @@
+/* "As featured in" scrolling logo strip. */
+.fi {
+  --fi-pad: 32px;
+  --fi-gap: 80px;
+  padding: var(--fi-pad) 0;
+  background: #fff;
+  overflow: hidden;
+}
+.fi-roomy {
+  --fi-pad: 72px;
+}
+.fi-compact {
+  --fi-gap: 40px;
+}
+.fi-eyebrow {
+  margin: 0 0 var(--fi-gap);
+  color: #8a948e;
+  font-family: var(--font-inter), sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-align: center;
+  text-transform: uppercase;
+}
+.fi-marquee {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  -webkit-mask-image: linear-gradient(to right, transparent 0%, black 8%, black 92%, transparent 100%);
+  mask-image: linear-gradient(to right, transparent 0%, black 8%, black 92%, transparent 100%);
+}
+.fi-track {
+  display: flex;
+  align-items: center;
+  gap: 72px;
+  width: max-content;
+  animation: fi-scroll 36s linear infinite;
+}
+.fi-marquee:hover .fi-track {
+  animation-play-state: paused;
+}
+@keyframes fi-scroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+.fi-item {
+  display: flex;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  width: 170px;
+  height: 64px;
+  text-decoration: none;
+}
+.fi-item img {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  max-height: 100%;
+  object-fit: contain;
+  filter: grayscale(60%) opacity(0.78);
+  transition: filter 0.3s ease, transform 0.3s ease;
+}
+.fi-item:hover img {
+  filter: grayscale(0%) opacity(1);
+  transform: scale(1.08);
+}
+/* The VoyageLA artwork is white on transparent, so it is inverted. */
+.fi-invert img {
+  filter: invert(82%) grayscale(60%) opacity(0.78);
+}
+.fi-invert:hover img {
+  filter: invert(82%) grayscale(0%) opacity(1);
+}
+/* iHeartRadio has no usable landscape logo; the live site sets it as text. */
+.fi-word {
+  min-width: 170px;
+  height: 60px;
+  padding: 0 8px;
+  color: #c6002b;
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 28px;
+  font-weight: 900;
+  letter-spacing: -0.5px;
+  line-height: 1;
+  white-space: nowrap;
+}
+.fi-word:hover {
+  color: #c6002b;
+  opacity: 0.85;
+}
+@media (max-width: 1024px) {
+  .fi-word {
+    min-width: 150px;
+    height: 50px;
+    font-size: 24px;
+  }
+}
+@media (max-width: 768px) {
+  .fi {
+    --fi-pad: 56px;
+  }
+  .fi-roomy {
+    --fi-pad: 32px;
+  }
+  .fi-track {
+    gap: 56px;
+    animation-duration: 28s;
+  }
+  .fi-item {
+    width: 130px;
+    height: 54px;
+  }
+  .fi-word {
+    min-width: 130px;
+    height: 44px;
+    font-size: 22px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .fi-track {
+    flex-wrap: wrap;
+    justify-content: center;
+    width: 100%;
+    animation: none;
+  }
+}

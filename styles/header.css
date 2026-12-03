@@ -1,0 +1,291 @@
+/* Header. Sizes measured off the live site at 1440, 1100, 900 and 390px. */
+.sh {
+  position: relative;
+  z-index: 100;
+  background: #1f3742;
+  font-family: var(--font-open-sans), sans-serif;
+}
+.sh-inner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: calc(100% - 20px);
+  max-width: 1360px;
+  margin: 0 auto;
+  padding: 10px 0;
+}
+.sh-logo {
+  flex: 0 0 15%;
+  padding: 10px 20px 10px 10px;
+  text-align: center;
+  line-height: 0;
+}
+.sh-logo img {
+  display: inline-block;
+  width: 85%;
+  max-width: 85%;
+  border-right: 1px solid #9baea0;
+}
+.sh-menu {
+  flex: 0 0 55%;
+  padding: 10px;
+}
+.sh-cta {
+  flex: 0 0 30%;
+  padding: 10px;
+  text-align: right;
+}
+.sh-cta a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 15px;
+  border-radius: 50px;
+  background: #9baea0;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1;
+  text-align: center;
+  text-decoration: none;
+}
+.sh-cta svg {
+  flex: none;
+  width: 14px;
+  height: auto;
+}
+
+/* Links, shared by all three menus */
+.sh-nav ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.sh-nav a,
+.sh-nav .has-sub > button {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  padding: 15px;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  color: #fff;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1;
+  text-align: left;
+  text-decoration: none;
+  white-space: normal;
+}
+.sh-nav a:hover,
+.sh-nav .has-sub > button:hover,
+.sh-nav .has-sub > button:focus {
+  background: none;
+  color: #fff;
+}
+.sh-caret svg {
+  display: block;
+  width: 9px;
+  height: 14px;
+}
+.sh-toggle,
+.sh-toggle:hover,
+.sh-toggle:focus,
+.sh-panel-close,
+.sh-panel-close:hover,
+.sh-panel-close:focus {
+  border: 0;
+  background: none;
+  color: #fff;
+}
+.sh-toggle,
+.sh-panel-close,
+.sh-overlay {
+  display: none;
+}
+
+/* Desktop: horizontal menu, dropdown on hover or keyboard focus */
+@media (min-width: 1025px) {
+  .sh-nav > ul {
+    display: flex;
+    flex-wrap: wrap;
+  }
+  .sh-nav .has-sub {
+    position: relative;
+  }
+  .sh-nav .has-sub > button {
+    padding-right: 14px;
+  }
+  .sh-caret {
+    margin-left: 10px;
+  }
+  .sh-sub {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    z-index: 9999;
+    width: 250px;
+    visibility: hidden;
+    opacity: 0;
+    background: #9baea0;
+    box-shadow: 0 4px 10px -2px rgba(0, 0, 0, 0.1);
+  }
+  .has-sub:hover .sh-sub,
+  .has-sub:focus-within .sh-sub {
+    visibility: visible;
+    opacity: 1;
+  }
+  .sh-sub li:not(:last-child) {
+    border-bottom: 1px solid #fff;
+  }
+}
+
+/* Tablet and phone: menu behind a button */
+@media (max-width: 1024px) {
+  .sh-toggle {
+    display: block;
+    width: auto;
+    margin-left: auto;
+    padding: 7.7px;
+    font-size: 22px;
+    line-height: 1;
+  }
+  .sh-toggle svg {
+    display: none;
+    height: 22px;
+  }
+  .sh-caret {
+    margin-left: auto;
+    padding: 10px;
+    border: 1px solid transparent;
+    transition: transform 0.2s;
+  }
+  .sh-nav .has-sub > button {
+    padding: 5px 4px 5px 15px;
+  }
+  .has-sub.is-open .sh-caret {
+    transform: rotate(180deg);
+  }
+  .sh-sub {
+    display: none;
+  }
+  .has-sub.is-open .sh-sub {
+    display: block;
+  }
+  .sh-nav .sh-sub a {
+    padding-left: 35px;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1024px) {
+  .sh-logo {
+    flex-basis: 25%;
+  }
+  .sh-logo img {
+    width: 95%;
+    max-width: 95%;
+  }
+  .sh-menu {
+    flex-basis: 30%;
+  }
+  .sh-cta {
+    flex-basis: 45%;
+  }
+  .sh-icon-menu:not(.is-open),
+  .sh-icon-close.is-open {
+    display: block;
+  }
+  .sh-nav {
+    display: none;
+    position: absolute;
+    top: calc(100% - 4px);
+    left: 0;
+    right: 0;
+    z-index: 9999;
+    background: #9baea0;
+  }
+  .sh-nav.is-open {
+    display: block;
+  }
+  .sh-nav > ul > li:not(:last-child),
+  .sh-sub li:not(:last-child) {
+    border-bottom: 1px solid #fff;
+  }
+  .has-sub.is-open .sh-caret {
+    border-color: #fff;
+  }
+}
+
+@media (max-width: 767px) {
+  .sh-inner {
+    align-items: flex-start;
+  }
+  .sh-logo {
+    flex-basis: 70%;
+    text-align: left;
+  }
+  .sh-logo img {
+    width: 50%;
+    max-width: 50%;
+    border: 0;
+  }
+  .sh-menu {
+    flex-basis: 30%;
+  }
+  .sh-cta {
+    display: none;
+  }
+  .sh-icon-menu {
+    display: block !important;
+  }
+  .sh-overlay.is-open {
+    display: block;
+    position: fixed;
+    inset: 0;
+    z-index: 9998;
+    background: rgba(0, 0, 0, 0.6);
+  }
+  .sh-nav {
+    position: fixed;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 9999;
+    width: 300px;
+    max-width: 100%;
+    padding: 30px;
+    overflow-y: auto;
+    visibility: hidden;
+    background: #9baea0;
+    transform: translateX(100%);
+    transition: transform 0.5s, visibility 0s 0.5s;
+  }
+  .sh-nav.is-open {
+    visibility: visible;
+    transform: none;
+    transition: transform 0.5s;
+  }
+  .sh-panel-close {
+    display: block;
+    position: absolute;
+    top: 5px;
+    right: 5px;
+    width: auto;
+    padding: 0;
+    line-height: 0;
+  }
+  .sh-panel-close svg {
+    width: 23px;
+    height: 23px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sh-nav,
+  .sh-caret {
+    transition: none !important;
+  }
+}

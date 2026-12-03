@@ -1,0 +1,120 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Family Intervention",
+    "serviceType": "Family Intervention",
+    "description": "A professionally facilitated family intervention in Los Angeles. A structured family meeting that helps a loved one accept the help they need, with treatment coordinated to begin immediately. Trained in both Johnson and Invitational models. Provided in person across Greater Los Angeles and by travel where situations require.",
+    "provider": {
+      "@type": "Organization",
+      "name": "Lifestyle Interventions",
+      "url": "https://lifestyleinterventions.com/",
+      "telephone": "+1-866-826-0985",
+      "areaServed": {
+        "@type": "Country",
+        "name": "United States"
+      }
+    },
+    "areaServed": [
+      {
+        "@type": "City",
+        "name": "Los Angeles"
+      },
+      {
+        "@type": "Country",
+        "name": "United States"
+      }
+    ],
+    "audience": {
+      "@type": "Audience",
+      "audienceType": "Families considering a professional intervention for a loved one struggling with substance use or mental health"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What is the difference between a family intervention and just talking to my loved one?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "A family intervention is a structured, professionally facilitated meeting with a defined goal: acceptance of treatment that day. The structure matters. Without it, family conversations about substance use or mental health tend to repeat patterns the family has already tried, and the loved one responds the way they have always responded."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Will my loved one resent us for holding an intervention?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Some people are angry at first. Most come to view the intervention later as the turning point in their recovery, and the family as the people who refused to give up on them. Resentment fades. The patterns that led to the crisis do not fade on their own."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Which intervention model is right for our family?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "There are two primary models in current practice: Johnson and Invitational. The Johnson Model fits situations where the family is unified and the person has been resistant. The Invitational Model fits families who prefer a transparent approach, where the person is invited to the meeting rather than surprised by it. In a confidential consultation, we discuss which approach is likely to fit your situation."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What if my loved one refuses treatment at the intervention?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "A well-prepared intervention plan accounts for it. The family delivers prepared consequences, the offer of help remains open, and we work with the family on the follow-through that often leads to acceptance days or weeks later. Refusal in the moment is not the end of the work."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How long does it take to plan a family intervention?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The timeline depends on travel for out-of-area family, the complexity of the situation, and how much preparation the family needs. For urgent situations, we move faster."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Who pays for the intervention services?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The family that engages us pays the consulting fee directly. Treatment itself is separate, paid by the family or covered by insurance to the treatment facility. We do not accept referral fees from treatment centers."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is Lifestyle Interventions a treatment center?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. Lifestyle Interventions is a crisis intervention, advisory, and recovery support service based in Los Angeles. We coordinate treatment with established providers but do not provide direct treatment ourselves."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Will my information be kept confidential?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Discretion is non-negotiable for every family we work with. We do not discuss cases, we do not share names, and our clients' privacy is protected at every stage of the engagement."
+        }
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://lifestyleinterventions.com/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Family Intervention in Los Angeles"
+      }
+    ]
+  }
+]

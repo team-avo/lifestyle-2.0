@@ -1,0 +1,87 @@
+/* Privacy Policy and Terms. Sizes and breakpoints taken from the live pages. */
+.lg-hero {
+  /* How far the photo runs up behind the header on the live page. */
+  --lift: 170px;
+  position: relative;
+  height: 460px;
+  padding-top: 59px;
+  overflow: hidden;
+  text-align: center;
+}
+.lg-hero::before {
+  content: "";
+  position: absolute;
+  inset: calc(-1 * var(--lift)) 0 0;
+  background:
+    linear-gradient(rgb(0 0 0 / 50%), rgb(0 0 0 / 50%)),
+    url("https://lifestyleinterventions.com/wp-content/uploads/2024/12/contact-img.jpg.webp") top center / cover no-repeat;
+}
+.lg-hero h1 {
+  position: relative;
+  color: #fff;
+  font-family: var(--font-inter), sans-serif;
+  font-size: 49px;
+  font-weight: 700;
+}
+.lg-text {
+  max-width: 1360px;
+  margin: 0 auto;
+  padding: 20px 10px;
+}
+.lg-text > :last-child {
+  margin-bottom: 0;
+}
+/* The text opens with its own copy of the title, styled like a heading 1. */
+.lg-text h2 {
+  font-weight: 400;
+}
+.lg-text h2:first-child {
+  font-size: 2.5rem;
+}
+@media (max-width: 1024px) {
+  .lg-hero {
+    --lift: 104px;
+    height: 555px;
+    padding-top: 196px;
+  }
+  .lg-text {
+    padding: 20px;
+  }
+}
+@media (max-width: 767px) {
+  .lg-hero {
+    height: 487px;
+    padding-top: 146px;
+  }
+  .lg-text h2:first-child {
+    font-size: clamp(28px, 8vw, 48px);
+  }
+}
+
+/* Terms is laid out slightly differently from Privacy on the live site. */
+.pg-terms .lg-hero {
+  --lift: 167px;
+  height: 463px;
+  padding-top: 61px;
+}
+.pg-terms .lg-text {
+  max-width: 1380px;
+  padding: 10px;
+}
+.pg-terms .lg-text h2 {
+  font-weight: 500;
+}
+@media (max-width: 1024px) {
+  .pg-terms .lg-hero {
+    --lift: 56px;
+    height: 603px;
+    padding-top: 243px;
+  }
+}
+@media (max-width: 767px) {
+  .pg-terms .lg-hero {
+    --lift: 67px;
+    height: 524px;
+    padding-top: 183px;
+  }
+}

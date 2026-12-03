@@ -1,6 +1,6 @@
 import type { MetadataRoute } from "next";
 import { getAllPages, getAllPosts, pathOf } from "@/lib/wp";
-import { isWpLosAngelesPage, isWpTopLevelPage } from "@/data/wp-routes";
+import { isWpTopLevelPage } from "@/data/wp-routes";
 
 const BASE = "https://lifestyleinterventions.com";
 
@@ -14,6 +14,8 @@ const STATIC = [
   "/recovery-mentor-vs-sober-companion/", "/free-treatment-center-guide/",
   "/family-intervention-prep-checklist/", "/discreet-family-guide/", "/family-intervention-assessment/",
   "/do-you-need-an-intervention/", "/when-to-stage-an-intervention/", "/what-to-say-phrase-cards/",
+  "/los-angeles/interventionist/", "/los-angeles/family-intervention/", "/los-angeles/recovery-mentoring/",
+  "/los-angeles/crisis-intervention-specialist/",
   "/privacy-policy/", "/terms-and-conditions/", "/blog/",
 ];
 
@@ -23,7 +25,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const [posts, pages] = await Promise.all([getAllPosts(), getAllPages()]);
   const wpPaths = pages
     .map((p) => pathOf(p.link))
-    .filter((p) => isWpTopLevelPage(p) || isWpLosAngelesPage(p))
+    .filter(isWpTopLevelPage)
     .filter((p) => !p.includes("thank-you"));
 
   return [

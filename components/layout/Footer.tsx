@@ -1,70 +1,108 @@
 import Link from "next/link";
 import { site } from "@/data/site";
-import { Container } from "@/components/primitives/Container";
+import { EnvelopeIcon, LockIcon, PhoneIcon } from "@/components/primitives/icons";
 
-const footerNav = [
-  { label: "Home", href: "/" },
-  { label: "Crisis Interventions", href: "/crisis-interventions/" },
-  { label: "Family Support", href: "/family-support-services/" },
-  { label: "Wellness Program", href: "/tailored-wellness-program/" },
+const laServices = [
+  { label: "Crisis Intervention Specialist", href: "/los-angeles/crisis-intervention-specialist/" },
+  { label: "Recovery Mentoring", href: "/los-angeles/recovery-mentoring/" },
+  { label: "Family Support Services", href: "/family-support-services/" },
+  { label: "Family Intervention", href: "/los-angeles/family-intervention/" },
+  { label: "Interventionist", href: "/los-angeles/interventionist/" },
+];
+
+const support = [
   { label: "Advisory", href: "/advisory/" },
-  { label: "Who We Help", href: "/who-we-help/" },
-  { label: "About Us", href: "/about/" },
-  { label: "Blog", href: "/blog/" },
+  { label: "Wellness program", href: "/tailored-wellness-program/" },
+  { label: "About", href: "/about/" },
   { label: "Contact", href: "/contact-us/" },
 ];
 
 export function Footer() {
   return (
-    <footer className="bg-brand text-white/75">
-      <Container className="grid gap-10 py-16 sm:grid-cols-2 lg:grid-cols-4">
-        <div>
+    <footer className="sf">
+      <nav className="sf-la" aria-label="Los Angeles Services">
+        <div className="sf-la-inner">
+          <h4>Los Angeles Services</h4>
+          <ul>
+            {laServices.map((l) => (
+              <li key={l.href}>
+                <Link href={l.href}>{l.label}</Link>
+              </li>
+            ))}
+          </ul>
+          <div className="sf-resources">
+            <strong>Resources</strong>
+            <Link href="/free-treatment-center-guide/">
+              Free guide: 7 questions to ask before choosing a treatment center
+            </Link>
+          </div>
+        </div>
+      </nav>
+
+      <div className="sf-grid">
+        <div className="sf-about">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src={site.logo} alt="Lifestyle Interventions" className="h-10 w-auto" />
-          <p className="mt-5 text-sm leading-relaxed text-white/65">{site.footerBlurb}</p>
+          <img src={site.logo} alt="Lifestyle Interventions" width={800} height={337} loading="lazy" />
+          <p>{site.footerBlurb}</p>
         </div>
 
-        <div>
-          <p className="text-xs font-semibold uppercase tracking-widest text-sage">Support</p>
-          <ul className="mt-4 grid grid-cols-2 gap-x-4 gap-y-2 text-sm lg:grid-cols-1">
-            {footerNav.map((item) => (
-              <li key={item.label}>
-                <Link href={item.href} className="hover:text-lime">{item.label}</Link>
+        <div className="sf-support">
+          <h4>Support</h4>
+          <ul className="sf-main">
+            <li>
+              <Link href="/">Home</Link>
+            </li>
+            <li>
+              <Link href="/signature-support-services/">Signature Services</Link>
+            </li>
+          </ul>
+          <ul className="sf-more">
+            {support.map((l) => (
+              <li key={l.href}>
+                <Link href={l.href}>{l.label}</Link>
               </li>
             ))}
           </ul>
         </div>
 
-        <div>
-          <p className="text-xs font-semibold uppercase tracking-widest text-sage">{site.vip.heading}</p>
-          <p className="mt-4 text-sm leading-relaxed text-white/65">{site.vip.blurb}</p>
-          <Link href="/contact-us/" className="mt-4 inline-block text-sm font-semibold text-lime">
-            Confidential Access →
-          </Link>
-        </div>
-
-        <div>
-          <p className="text-xs font-semibold uppercase tracking-widest text-sage">Contact</p>
-          <ul className="mt-4 space-y-2 text-sm">
+        <div className="sf-contact">
+          <h4>Contact</h4>
+          <ul>
             <li>
-              <a href={site.phoneHref} className="hover:text-lime">{site.phoneDisplay}</a>
+              <a href={site.phoneHref}>
+                <PhoneIcon />
+                <span>{site.phoneDisplay}</span>
+              </a>
             </li>
             <li>
-              <a href={`mailto:${site.email}`} className="hover:text-lime">{site.email}</a>
+              <a href={`mailto:${site.email}`}>
+                <EnvelopeIcon />
+                <span>{site.email}</span>
+              </a>
             </li>
           </ul>
         </div>
-      </Container>
 
-      <div className="border-t border-white/10">
-        <Container className="flex flex-col items-center justify-between gap-3 py-6 text-xs text-white/55 sm:flex-row">
-          <p>{site.copyright}</p>
-          <div className="flex gap-5">
-            {site.legal.map((l) => (
-              <Link key={l.href} href={l.href} className="hover:text-white">{l.label}</Link>
-            ))}
-          </div>
-        </Container>
+        <div className="sf-vip">
+          <h4>{site.vip.heading}</h4>
+          <Link href={site.vip.href}>
+            <LockIcon />
+            <span>Confidential Access</span>
+          </Link>
+          <p>{site.vip.blurb}</p>
+        </div>
+      </div>
+
+      <div className="sf-legal">
+        <p>
+          {site.copyright}
+          {site.legal.map((l) => (
+            <span key={l.href}>
+              {" "}
+              | <Link href={l.href}>{l.label}</Link>
+            </span>
+          ))}
+        </p>
       </div>
     </footer>
   );

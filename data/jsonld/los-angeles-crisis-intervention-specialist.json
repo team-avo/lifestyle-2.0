@@ -1,0 +1,91 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "@id": "https://lifestyleinterventions.com/los-angeles/crisis-intervention-specialist/#service",
+    "serviceType": "Crisis Intervention Specialist",
+    "name": "Crisis Intervention Specialist in Los Angeles",
+    "url": "https://lifestyleinterventions.com/los-angeles/crisis-intervention-specialist/",
+    "areaServed": {
+      "@type": "City",
+      "name": "Los Angeles"
+    },
+    "provider": {
+      "@type": "Organization",
+      "name": "Lifestyle Interventions",
+      "url": "https://lifestyleinterventions.com/",
+      "telephone": "+1-866-826-0985",
+      "email": "info@lifestyleinterventions.com"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What does a crisis intervention specialist do?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "A crisis intervention specialist plans and facilitates a structured meeting between a person in crisis and their family. The goal is to help the person accept professional help. The specialist coordinates the preparation, the conversation itself, and the immediate transition to treatment when the person agrees."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "When should a Los Angeles family call an intervention specialist?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Families call when a loved one is in crisis and refusing help. Common triggers include substance use that the person will not address, repeated unsuccessful treatment, a mental health emergency, or a pattern of decline that the family cannot resolve alone."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is Lifestyle Interventions a treatment center?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. Lifestyle Interventions is a crisis intervention, advisory, and recovery support service based in Los Angeles. We coordinate treatment with established providers but do not provide direct treatment ourselves."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How quickly can you respond?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "For acute crises, we mobilize quickly and can often start work with a family the same day or the next. For planned interventions, we work with the family on the timeline that supports the best outcome, which usually means a planning window of several days to a few weeks before the meeting itself."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What credentials does the team hold?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Founder Chris Howard holds a Certified Alcohol and Drug Counselor credential (CADC-III, Sober College) and a Certified Case Manager Interventionist credential (CCMI-M, Breining Institute). He holds a B.A. in Psychology from UCLA and has substantial experience in behavioral health. The wider team brings additional credentials in mental health, family systems, and recovery support."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Will my information be kept confidential?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Discretion is non-negotiable for every family we work with. We do not discuss cases, we do not share names, and our clients' privacy is protected at every stage of the engagement. For professionals, executives, and public figures, the standard of discretion is the foundation of how we operate."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do you only work in Los Angeles?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "We are based in Los Angeles and most of our work happens across Greater LA. We also travel when families outside the area need in-person intervention support, and we have worked with families across Southern California and nationally."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What does a crisis intervention cost?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Costs vary based on the complexity of the case, the level of family involvement, and the scope of follow-up support. We discuss fees transparently during the initial consultation, with no obligation to proceed."
+        }
+      }
+    ]
+  }
+]

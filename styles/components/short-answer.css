@@ -1,0 +1,64 @@
+/* "The short answer" definition card shown under the hero on topic pages. */
+.sa {
+  max-width: 980px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+.sa-inner {
+  padding: 44px 56px;
+  border: 1.5px solid #9dbfa3;
+  border-radius: 14px;
+  background: #fff;
+}
+.sa .sa-eyebrow {
+  margin: 0 0 20px;
+  color: #9dbfa3;
+  font-family: Roboto, Helvetica, sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+.sa p {
+  color: #1f3742;
+  font-family: var(--font-lora), Georgia, serif;
+}
+.sa .sa-lead {
+  margin: 0 0 16px;
+  font-size: 20px;
+  line-height: 1.7;
+}
+.sa .sa-row {
+  margin: 0 0 12px;
+  font-size: 17px;
+  line-height: 1.65;
+}
+.sa .sa-row:last-child {
+  margin-bottom: 0;
+}
+.sa .sa-row strong {
+  margin-right: 4px;
+  font-weight: 600;
+}
+@media (max-width: 768px) {
+  .sa {
+    margin: 28px auto;
+    padding: 0 16px;
+  }
+  .sa-inner {
+    padding: 28px 24px;
+    border-radius: 12px;
+  }
+  .sa .sa-eyebrow {
+    margin-bottom: 16px;
+    font-size: 12px;
+    letter-spacing: 2px;
+  }
+  .sa .sa-lead {
+    font-size: 17px;
+    line-height: 1.65;
+  }
+  .sa .sa-row {
+    font-size: 15px;
+  }
+}

@@ -1,0 +1,120 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Interventionist Services",
+    "serviceType": "Interventionist",
+    "description": "Credentialed interventionist services in Los Angeles. A structured intervention process for families whose loved one is refusing help and for clinicians referring patients who are not engaging with treatment. Provided in person across Greater Los Angeles and by travel where situations require.",
+    "provider": {
+      "@type": "Organization",
+      "name": "Lifestyle Interventions",
+      "url": "https://lifestyleinterventions.com/",
+      "telephone": "+1-866-826-0985",
+      "areaServed": {
+        "@type": "Country",
+        "name": "United States"
+      }
+    },
+    "areaServed": [
+      {
+        "@type": "City",
+        "name": "Los Angeles"
+      },
+      {
+        "@type": "Country",
+        "name": "United States"
+      }
+    ],
+    "audience": {
+      "@type": "Audience",
+      "audienceType": "Families and the clinicians who refer them"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What is the difference between an interventionist and a therapist?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "A therapist provides ongoing clinical care, usually in a sustained one-on-one or group format. An interventionist plans and facilitates a specific kind of structured meeting designed to move a person from refusing help to accepting it. The two roles complement each other."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What credentials should I look for in an interventionist?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Look for credentials in both behavioral health counseling and intervention methodology specifically. The CADC family of credentials verifies counseling training. The CCMI, CIP, or BRI credentials verify intervention-specific training. The strongest practitioners hold both. Chris Howard holds CADC-III and CCMI-M."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How is Lifestyle Interventions different from a treatment center?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "We are not a treatment center. We are a Los Angeles-based intervention and recovery support service. We coordinate treatment with established providers on behalf of families, but we do not provide direct treatment ourselves."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do you accept referral fees from treatment centers?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. We do not accept referral fees, kickbacks, or any form of compensation from treatment facilities. Our fees are paid by the families who engage us. This protects the independence of our recommendations."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How quickly can you respond?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "For acute crises, we move as quickly as the situation allows. For planned interventions, the planning timeline depends on the family and the complexity of the situation."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Will my information be kept confidential?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Discretion is non-negotiable for every family we work with. We do not discuss cases, we do not share names, and our clients&rsquo; privacy is protected at every stage of the engagement."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do you work with insurance?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Intervention services themselves are typically not covered by health insurance and are paid directly by the family. The treatment that we coordinate to follow the intervention is often covered by insurance, depending on the treatment program and the family&rsquo;s coverage."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do you only work in Los Angeles?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "We are based in Los Angeles, and most of our work happens across Greater LA. We also travel when families outside the area need in-person intervention support, and we have supported families across Southern California and nationally."
+        }
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://lifestyleinterventions.com/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Interventionist in Los Angeles"
+      }
+    ]
+  }
+]

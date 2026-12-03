@@ -1,66 +1,102 @@
-import type { Metadata } from "next";
+import "@/styles/components/headings.css";
+import "@/styles/pages/advisory.css";
+import { PillButton } from "@/components/primitives/PillButton";
 import { PageHero } from "@/components/sections/PageHero";
-import { FeatureCards } from "@/components/sections/FeatureCards";
-import { CTABand } from "@/components/sections/CTABand";
+import { lato } from "@/lib/fonts";
+import { seo } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Experts in Intervention & Recovery",
-  description:
-    "Non-clinical advisory and oversight for families and professionals facing complex mental health and substance use challenges.",
-};
+export const metadata = seo("/advisory/");
+
+const U = "https://lifestyleinterventions.com/wp-content/uploads/2026/03";
+
+const services = [
+  {
+    title: "1. Crisis Consultation & Oversight",
+    image: `${U}/comforting-colleague-scaled.jpg.webp`,
+    body: "Advisory services give families and professionals experienced oversight when a mental health or behavioral situation grows complex. Unlike clinical treatment, advisory work focuses on strategy, coordination, and accountability: assessing the situation, recommending next steps, and managing the moving parts. It is guidance and structure, not therapy or medical care.",
+  },
+  {
+    title: "2. Long-Term Coordination",
+    image: `${U}/happy-coworkes-shaking-hands-after-business-presentation-office-scaled.jpg.webp`,
+    body: "Ongoing oversight ensuring continuity of care, aligned communication, and sustainable progress.",
+  },
+  {
+    title: "3. Treatment Placement Strategy",
+    image: `${U}/discussing-financial-reports-scaled.jpg.webp`,
+    body: "Carefully curated treatment recommendations with seamless admissions and transition management for optimal fit.",
+  },
+];
+
+const framework = [
+  {
+    title: "Crisis Engagement",
+    body: "Stabilization planning, crisis strategy, safe transitions, and recommendations within 72 hours.",
+  },
+  {
+    title: "Ongoing Advisory",
+    body: "Long-term oversight, monthly updates, structured accountability, defensible reporting.",
+  },
+  {
+    title: "Comprehensive Oversight",
+    body: "Crisis + ongoing advisory plus governance frameworks, annual reviews, and integrated professional coordination.",
+  },
+];
 
 export default function AdvisoryPage() {
   return (
-    <>
+    <main id="main" className={`site pg-advisory ${lato.variable}`}>
       <PageHero
-        eyebrow="Where Care Meets Responsibility."
-        title="Lifestyle Interventions Advisory"
-        intro="Non-clinical advisory and oversight for families and professionals dealing with complex mental health and substance use challenges."
-        primaryCta={{ label: "Contact Us Today", href: "/contact-us/" }}
-      />
+        className="ad-hero"
+        image={`${U}/businessman-showing-changes-report-scaled.jpg.webp`}
+        title={
+          <>
+            Lifestyle Interventions <br />
+            Advisory
+          </>
+        }
+      >
+        <PillButton href="/contact-us/" size="lg">
+          Contact Us Today
+        </PillButton>
+      </PageHero>
 
-      <FeatureCards
-        surface
-        eyebrow="Advisory Services"
-        heading="Guidance and structure, not therapy or medical care"
-        features={[
-          {
-            kicker: "01",
-            title: "Crisis Consultation & Oversight",
-            body: "Experienced oversight when a situation grows complex: assessing the situation, recommending next steps, and managing the moving parts with strategy, coordination, and accountability.",
-          },
-          {
-            kicker: "02",
-            title: "Long-Term Coordination",
-            body: "Ongoing oversight that ensures continuity of care, aligned communication across providers, and sustainable progress.",
-          },
-          {
-            kicker: "03",
-            title: "Treatment Placement Strategy",
-            body: "Curated treatment recommendations, with admissions and transition management for the best possible fit.",
-          },
-        ]}
-      />
+      <section className="ad-services">
+        <h2 className="kicker">Lifestyle Interventions Advisory</h2>
+        <h2 className="title-xl">Where Care Meets Responsibility.</h2>
+        <p className="copy-lg">
+          Lifestyle Interventions provides non-clinical advisory and oversight services for families and professionals
+          navigating complex mental health and substance use challenges.
+        </p>
+        <div className="ad-cards">
+          {services.map((s) => (
+            <article key={s.title} className="ad-card">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src={s.image} alt="" width={2560} height={1707} loading="lazy" />
+              <h3>{s.title}</h3>
+              <p>{s.body}</p>
+            </article>
+          ))}
+        </div>
+        <PillButton href="/contact-us/" size="lg">
+          Contact Us
+        </PillButton>
+      </section>
 
-      <FeatureCards
-        eyebrow="Advisory Engagement Framework"
-        heading="Choose the level of engagement that fits"
-        features={[
-          {
-            title: "Crisis Engagement",
-            body: "Stabilization planning, crisis strategy, safe transitions, and recommendations within 72 hours.",
-          },
-          {
-            title: "Ongoing Advisory",
-            body: "Long-term oversight, monthly updates, structured accountability, and defensible reporting.",
-          },
-          {
-            title: "Comprehensive Oversight",
-            body: "Crisis plus ongoing advisory, with governance frameworks, annual reviews, and integrated professional coordination.",
-          },
-        ]}
-      />
-      <CTABand />
-    </>
+      <section className="ad-framework">
+        <div className="ad-panel">
+          <h2 className="kicker">Framework</h2>
+          <h2 className="ad-panel-title">
+            Advisory Engagement <br />
+            Framework
+          </h2>
+          {framework.map((f) => (
+            <div key={f.title} className="ad-row">
+              <h4>{f.title}</h4>
+              <p>{f.body}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+    </main>
   );
 }

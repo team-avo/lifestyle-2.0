@@ -1,95 +1,100 @@
 "use client";
 
 import Link from "next/link";
-import { useState } from "react";
+import { usePathname } from "next/navigation";
+import { useEffect, useState } from "react";
 import { nav } from "@/data/nav";
 import { site } from "@/data/site";
-import { Container } from "@/components/primitives/Container";
-import { Button } from "@/components/primitives/Button";
+import { AngleDownIcon, ArrowIcon, CloseIcon, MenuIcon } from "@/components/primitives/icons";
 
+/**
+ * Three layouts, same as the live site:
+ *   >= 1025px  horizontal menu with a hover dropdown
+ *   768-1024   menu button that drops a full-width list
+ *   < 768      menu button that slides in a panel from the right
+ */
 export function Header() {
-  const [open, setOpen] = useState(false);
+  const pathname = usePathname();
+  const [menuOpen, setMenuOpen] = useState(false);
+  const [subOpen, setSubOpen] = useState(false);
+
+  // Close everything after navigating.
+  useEffect(() => {
+    setMenuOpen(false);
+    setSubOpen(false);
+  }, [pathname]);
+
+  useEffect(() => {
+    if (!menuOpen) return;
+    const onKey = (e: KeyboardEvent) => e.key === "Escape" && setMenuOpen(false);
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [menuOpen]);
 
   return (
-    <header className="sticky top-0 z-50 bg-brand">
-      <Container className="flex h-20 items-center justify-between gap-6">
-        <Link href="/" aria-label="Lifestyle Interventions home" className="flex-none">
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src={site.logo} alt="Lifestyle Interventions" className="h-10 w-auto" />
-        </Link>
+    <header className="sh">
+      <div className="sh-inner">
+        <div className="sh-logo">
+          <Link href="/" aria-label="Lifestyle Interventions home">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src={site.logo} alt="Lifestyle Interventions" width={800} height={337} fetchPriority="high" />
+          </Link>
+        </div>
 
-        <nav className="hidden items-center gap-7 xl:flex">
-          {nav.map((item) => (
-            <div key={item.label} className="group relative py-6">
-              <Link
-                href={item.href}
-                className="text-sm font-semibold text-white/90 transition-colors hover:text-lime"
-              >
-                {item.label}
-                {item.children && <span className="ml-1 text-xs">▾</span>}
-              </Link>
-              {item.children && (
-                <div className="invisible absolute left-0 top-full w-60 translate-y-1 rounded-card bg-white p-2 opacity-0 shadow-card transition-all group-hover:visible group-hover:translate-y-0 group-hover:opacity-100">
-                  {item.children.map((child) => (
-                    <Link
-                      key={child.label}
-                      href={child.href}
-                      className="block rounded-md px-3 py-2 text-sm text-ink hover:bg-surface"
-                    >
-                      {child.label}
-                    </Link>
-                  ))}
-                </div>
+        <div className="sh-menu">
+          <button
+            type="button"
+            className="sh-toggle"
+            aria-label={menuOpen ? "Close menu" : "Open menu"}
+            aria-expanded={menuOpen}
+            aria-controls="site-menu"
+            onClick={() => setMenuOpen((v) => !v)}
+          >
+            <MenuIcon className={menuOpen ? "sh-icon-menu is-open" : "sh-icon-menu"} />
+            <CloseIcon className={menuOpen ? "sh-icon-close is-open" : "sh-icon-close"} />
+          </button>
+
+          <div className={menuOpen ? "sh-overlay is-open" : "sh-overlay"} onClick={() => setMenuOpen(false)} />
+
+          <nav id="site-menu" className={menuOpen ? "sh-nav is-open" : "sh-nav"} aria-label="Main">
+            <button type="button" className="sh-panel-close" aria-label="Close menu" onClick={() => setMenuOpen(false)}>
+              <CloseIcon />
+            </button>
+            <ul>
+              {nav.map((item) =>
+                item.children ? (
+                  <li key={item.label} className={subOpen ? "has-sub is-open" : "has-sub"}>
+                    <button type="button" aria-expanded={subOpen} onClick={() => setSubOpen((v) => !v)}>
+                      {item.label}
+                      <span className="sh-caret">
+                        <AngleDownIcon />
+                      </span>
+                    </button>
+                    <ul className="sh-sub">
+                      {item.children.map((child) => (
+                        <li key={child.href}>
+                          <Link href={child.href}>{child.label}</Link>
+                        </li>
+                      ))}
+                    </ul>
+                  </li>
+                ) : (
+                  <li key={item.label}>
+                    <Link href={item.href}>{item.label}</Link>
+                  </li>
+                )
               )}
-            </div>
-          ))}
-        </nav>
-
-        <div className="hidden xl:block">
-          <Button href={site.primaryCta.href} variant="sage">{site.primaryCta.label}</Button>
+            </ul>
+          </nav>
         </div>
 
-        <button
-          type="button"
-          aria-label="Toggle menu"
-          aria-expanded={open}
-          onClick={() => setOpen((v) => !v)}
-          className="rounded-full border border-white/30 px-4 py-2 text-sm text-white xl:hidden"
-        >
-          Menu
-        </button>
-      </Container>
-
-      {open && (
-        <div className="border-t border-white/10 bg-brand xl:hidden">
-          <Container className="flex flex-col gap-1 py-4">
-            {nav.map((item) => (
-              <div key={item.label}>
-                <Link
-                  href={item.href === "#" ? item.children?.[0].href ?? "/" : item.href}
-                  className="block py-2 text-sm font-semibold text-white"
-                  onClick={() => setOpen(false)}
-                >
-                  {item.label}
-                </Link>
-                {item.children?.map((child) => (
-                  <Link
-                    key={child.label}
-                    href={child.href}
-                    className="block py-1.5 pl-4 text-sm text-white/70"
-                    onClick={() => setOpen(false)}
-                  >
-                    {child.label}
-                  </Link>
-                ))}
-              </div>
-            ))}
-            <div className="mt-3">
-              <Button href={site.primaryCta.href} variant="sage">{site.primaryCta.label}</Button>
-            </div>
-          </Container>
+        <div className="sh-cta">
+          <Link href={site.primaryCta.href}>
+            <span>{site.primaryCta.label}</span>
+            <ArrowIcon />
+          </Link>
         </div>
-      )}
+      </div>
     </header>
   );
 }

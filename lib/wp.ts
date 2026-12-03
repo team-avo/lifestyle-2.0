@@ -10,13 +10,24 @@
 // the build fails loudly (or ISR keeps the last good page) instead of quietly
 // publishing a 404.
 
-import { isWpLosAngelesPage, isWpTopLevelPage, WP_CONTENT_ONLY_PATHS } from "@/data/wp-routes";
+import { isWpTopLevelPage, WP_CONTENT_ONLY_PATHS } from "@/data/wp-routes";
 
 const API = process.env.WP_API_BASE ?? "https://lifestyleinterventions.com/wp-json/wp/v2";
 const SITE = "https://lifestyleinterventions.com";
 const TTL_MS = 60 * 60 * 1000; // matches the routes' `revalidate = 3600`
 
-export type WpListItem = { id: number; slug: string; link: string; title: string; date?: string; excerpt?: string };
+/** What Yoast has for the page: exact title, description and share image. */
+export type WpSeo = { title?: string; description?: string; image?: string };
+export type WpListItem = {
+  id: number;
+  slug: string;
+  link: string;
+  title: string;
+  date?: string;
+  excerpt?: string;
+  template?: string;
+  seo: WpSeo;
+};
 export type WpDoc = WpListItem & { content: string };
 
 type Raw = {
@@ -27,6 +38,8 @@ type Raw = {
   title: { rendered: string };
   excerpt?: { rendered: string };
   content?: { rendered: string };
+  template?: string;
+  yoast_head_json?: { title?: string; description?: string; og_image?: { url: string }[] };
 };
 
 // ---- helpers ---------------------------------------------------------------
@@ -71,7 +84,13 @@ function toItem(r: Raw): WpListItem {
     link: r.link,
     title: decode(r.title.rendered),
     date: r.date,
-    excerpt: r.excerpt ? stripTags(r.excerpt.rendered) : undefined,
+    excerpt: r.excerpt ? stripTags(r.excerpt.rendered).replace(/\s*\[…\]$/, "") : undefined,
+    template: r.template,
+    seo: {
+      title: r.yoast_head_json?.title && decode(r.yoast_head_json.title),
+      description: r.yoast_head_json?.description && decode(r.yoast_head_json.description),
+      image: r.yoast_head_json?.og_image?.[0]?.url,
+    },
   };
 }
 
@@ -127,8 +146,10 @@ async function fetchAll(type: "posts" | "pages", query: string): Promise<Raw[]> 
 
 // ---- bundles (a handful of requests per build worker) ----------------------
 
+const SEO_FIELDS = "yoast_head_json.title,yoast_head_json.description,yoast_head_json.og_image";
+
 const postsBundle = memo(() =>
-  fetchAll("posts", "_fields=id,slug,link,date,title,excerpt,content")
+  fetchAll("posts", `_fields=id,slug,link,date,title,excerpt,content,${SEO_FIELDS}`)
 );
 
 const pagesIndex = memo(() => fetchAll("pages", "_fields=id,slug,link,title"));
@@ -139,11 +160,11 @@ const servedPagesBundle = memo(async () => {
   const ids = index
     .filter((p) => {
       const path = pathOf(p.link);
-      return isWpTopLevelPage(path) || isWpLosAngelesPage(path) || WP_CONTENT_ONLY_PATHS.includes(path);
+      return isWpTopLevelPage(path) || WP_CONTENT_ONLY_PATHS.includes(path);
     })
     .map((p) => p.id);
   if (ids.length === 0) return [];
-  return fetchAll("pages", `include=${ids.join(",")}&_fields=id,slug,link,title,content`);
+  return fetchAll("pages", `include=${ids.join(",")}&_fields=id,slug,link,title,content,template,${SEO_FIELDS}`);
 });
 
 // ---- public API ------------------------------------------------------------
@@ -162,7 +183,7 @@ export async function getAllPages(): Promise<WpListItem[]> {
   return (await pagesIndex()).map(toItem);
 }
 
-/** A WP-served page by its exact public path, e.g. "/los-angeles/interventionist/". */
+/** A WP-served page by its exact public path, e.g. "/interventionist-california/". */
 export async function getPageByPath(path: string): Promise<WpDoc | null> {
   const raw = (await servedPagesBundle()).find((p) => pathOf(p.link) === path);
   return raw ? toDoc(raw) : null;

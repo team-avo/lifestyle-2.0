@@ -1,0 +1,66 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Do you take referral fees?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. I do not operate a treatment facility and I do not take referral fees."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Will you take over my client?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. My work is a discrete engagement around a specific conversation and placement."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What if I am not sure an intervention is right?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Call me and describe the situation. I will tell you honestly if I think something else fits better."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do you work outside Los Angeles?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. I travel where that is the right approach and coordinate remotely where it is not."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How quickly can you respond?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "That depends on urgency and availability. Say on the first call if it is time sensitive."
+        }
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://lifestyleinterventions.com/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "For Therapists and Referral Partners",
+        "item": "https://lifestyleinterventions.com/for-professionals/"
+      }
+    ]
+  }
+]

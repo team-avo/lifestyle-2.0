@@ -1,0 +1,72 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Can I force my adult child into rehab?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Generally no. California has narrow provisions for involuntary psychiatric holds, and substance use alone rarely meets the criteria."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Should I let them live at home?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "There is no universal answer. What matters is whether the conditions are clear, agreed and actually enforced."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is giving money always enabling?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. Paying a provider directly is different from cash. Pay the provider, not the person."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What if my partner and I disagree?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Resolve that first. Inconsistent parents produce no consequence at all."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How long do I wait?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Waiting for rock bottom is one of the most damaging ideas families are given. Families usually have more options earlier than they think."
+        }
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://lifestyleinterventions.com/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Who We Help",
+        "item": "https://lifestyleinterventions.com/who-we-help/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "For Parents of Adult Children",
+        "item": "https://lifestyleinterventions.com/who-we-help/parents-adult-children/"
+      }
+    ]
+  }
+]

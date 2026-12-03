@@ -1,0 +1,66 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Can an employer require treatment?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "That is a legal question for your own counsel, and the answer depends on your jurisdiction, your policies and the role. I can tell you what an intervention can practically do, and how it fits alongside your own process."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does the family have to be involved?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Not always. Sometimes the most effective room includes colleagues rather than relatives. We decide that during planning."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What if they refuse?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Refusal is common and rarely final. What matters most is what the organisation does consistently afterwards."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is this confidential?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Conversations with me are confidential. What happens inside your organisation is governed by your own policies."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do you work with companies outside Los Angeles?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes, travelling where that is the right approach and coordinating remotely where it is not."
+        }
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://lifestyleinterventions.com/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "For Employers and HR",
+        "item": "https://lifestyleinterventions.com/for-employers/"
+      }
+    ]
+  }
+]

@@ -1,0 +1,182 @@
+main.pg-intervention-models-johnson #content,
+main.pg-intervention-models-johnson .site-main,
+main.pg-intervention-models-johnson div.site-main,
+main.pg-intervention-models-johnson .page-content {
+  max-width: none !important;
+  width: 100% !important;
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+}
+main.pg-intervention-models-johnson .page-header {
+  display: none !important;
+}
+main.pg-intervention-models-johnson #content > * {
+  margin: 0 !important;
+  padding: 0 !important;
+}
+main.pg-intervention-models-johnson section[class*="lm-"] {
+  width: 100%;
+  max-width: 100vw;
+  box-sizing: border-box;
+}
+:where(.pg-intervention-models-johnson) .page-content {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 0;
+  font-family: var(--font-lora), Georgia, serif;
+}
+:where(.pg-intervention-models-johnson) .lm-hero h1 {
+  font-family: var(--font-lora), Georgia, serif !important;
+  font-size: 46px !important;
+  font-weight: 600 !important;
+  line-height: 1.2 !important;
+  color: #fff !important;
+  margin: 0 0 22px 0 !important;
+}
+:where(.pg-intervention-models-johnson) .lm-valueprop p {
+  font-size: 18px !important;
+}
+:where(.pg-intervention-models-johnson) .lm-capture h2 {
+  color: rgb(31,55,66) !important;
+}
+:where(.pg-intervention-models-johnson) .lm-faq details {
+  background: #fff;
+  border: 1px solid rgb(223,234,227);
+  border-radius: 12px;
+  margin-bottom: 12px;
+  overflow: hidden;
+}
+:where(.pg-intervention-models-johnson) .lm-faq summary {
+  font-family: var(--font-lora), Georgia, serif;
+  font-size: 17px;
+  font-weight: 600;
+  color: rgb(31,55,66);
+  padding: 20px 60px 20px 24px;
+  cursor: pointer;
+  list-style: none;
+  position: relative;
+}
+:where(.pg-intervention-models-johnson) .lm-faq summary::-webkit-details-marker {
+  display: none;
+}
+:where(.pg-intervention-models-johnson) .lm-faq summary::after {
+  content: "+";
+  position: absolute;
+  right: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: rgb(234,241,236);
+  color: rgb(125,147,133);
+  text-align: center;
+  line-height: 30px;
+  font-size: 18px;
+  font-weight: 700;
+}
+:where(.pg-intervention-models-johnson) .lm-faq details[open] summary::after {
+  content: "\2212";
+}
+:where(.pg-intervention-models-johnson) .lm-faq details p {
+  padding: 0 24px 22px 24px;
+  margin: 0 !important;
+  font-family: var(--font-open-sans), sans-serif !important;
+  font-size: 16px !important;
+  line-height: 1.6 !important;
+  color: rgb(51,51,51) !important;
+}
+@media (max-width: 600px) {
+  :where(.pg-intervention-models-johnson) .lm-hero h1 {
+    font-size: 34px !important;
+  }
+}
+main.pg-intervention-models-johnson .page-header {
+  display: none !important;
+}
+@media (max-width:860px) {
+  :where(.pg-intervention-models-johnson) .lm-pain > div {
+    grid-template-columns: 1fr !important;
+    gap: 32px !important;
+  }
+  :where(.pg-intervention-models-johnson) .lm-pain-img img {
+    aspect-ratio: 4/3 !important;
+  }
+}
+@media (max-width: 980px) {
+  :where(.pg-intervention-models-johnson) .lm-step-grid {
+    grid-template-columns: repeat(2,1fr) !important;
+  }
+}
+@media (max-width: 640px) {
+  :where(.pg-intervention-models-johnson) .lm-step-grid {
+    grid-template-columns: 1fr !important;
+  }
+}
+@media (max-width: 880px) {
+  :where(.pg-intervention-models-johnson) .lm-qual-grid {
+    grid-template-columns: 1fr !important;
+    gap: 24px !important;
+  }
+}
+@media (max-width:980px) {
+  :where(.pg-intervention-models-johnson) .lm-about-grid {
+    grid-template-columns: 1fr !important;
+  }
+  :where(.pg-intervention-models-johnson) .lm-about-content {
+    padding: 64px 28px !important;
+    justify-self: stretch !important;
+    max-width: none !important;
+  }
+  :where(.pg-intervention-models-johnson) .lm-about-image {
+    min-height: 360px !important;
+  }
+}
+:where(.pg-intervention-models-johnson) .lm-faq-item summary::-webkit-details-marker {
+  display: none;
+}
+:where(.pg-intervention-models-johnson) .lm-faq-item[open] summary .lm-faq-icon::before {
+  content: "";
+}
+@media (max-width: 980px) {
+  :where(.pg-intervention-models-johnson) .lm-faq-grid {
+    grid-template-columns: 1fr !important;
+    gap: 32px !important;
+  }
+  :where(.pg-intervention-models-johnson) .lm-faq-image img {
+    border-radius: 0 !important;
+    aspect-ratio: 4/3 !important;
+  }
+  :where(.pg-intervention-models-johnson) .lm-faq-content {
+    padding: 0 24px !important;
+  }
+}
+.pg-intervention-models-johnson .u1 {
+  font-size: 13px !important;
+  font-weight: 600 !important;
+  color: rgb(168,179,167) !important;
+  letter-spacing: 4px !important;
+  text-transform: uppercase !important;
+  margin: 0 0 28px 0 !important;
+  line-height: 1 !important;
+}
+.pg-intervention-models-johnson .u2 {
+  font-size: 13px !important;
+  font-weight: 600 !important;
+  color: rgb(168,179,167) !important;
+  letter-spacing: 4px !important;
+  text-transform: uppercase !important;
+  margin: 0 0 22px 0 !important;
+  line-height: 1 !important;
+}
+.pg-intervention-models-johnson .u3 {
+  font-size: 13px !important;
+  font-weight: 600 !important;
+  color: rgb(168,179,167) !important;
+  letter-spacing: 4px !important;
+  text-transform: uppercase !important;
+  margin: 0 0 24px 0 !important;
+  line-height: 1 !important;
+}

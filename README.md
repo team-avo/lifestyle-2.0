@@ -1,39 +1,63 @@
 # Lifestyle Interventions, Rebuild (lifestyle-2.0)
 
-Rebuild of lifestyleinterventions.com in Next.js 15 + TypeScript + Tailwind.
-See [ARCHITECTURE.md](./ARCHITECTURE.md) for the full plan.
-
-## Status
-
-Phase 0 skeleton: design tokens, layout (Header / Footer / Nav), a few homepage
-sections, the programmatic location template, a working contact form, and the
-`/api/lead` GHL route. Content (76 blog posts, 48 location pages, remaining
-marketing pages) is not built yet.
+Rebuild of lifestyleinterventions.com in Next.js 15 + TypeScript, matched to the
+live WordPress site page by page: same URLs, copy, layout, fonts and SEO tags.
+[ARCHITECTURE.md](./ARCHITECTURE.md) is the original plan. Where it differs from
+the code (it describes a shared Tailwind design system), trust the code.
 
 ## Run
 
 ```bash
 npm install
-cp .env.example .env.local   # fill GHL_WEBHOOK_URL to send real leads
+cp .env.example .env.local
 npm run dev                  # http://localhost:3000
 ```
 
-Without `GHL_WEBHOOK_URL`, the contact form validates and reCAPTCHA is skipped,
-but no lead is forwarded (it returns a 502). Set it to the "Website Leads Intake"
-inbound webhook to go end-to-end.
+Builds need internet access: blog posts and some pages come from the live
+WordPress REST API.
 
-## Layout
+Leave `GHL_WEBHOOK_URL` blank while developing. Forms then fail safely. With a
+real value every submission creates a lead and texts the client's staff.
+
+## Where things are
 
 ```
-app/            routes (trailingSlash:true to match WordPress)
-  api/lead/     Node backend: validate + reCAPTCHA + forward to GHL
+app/                 one folder per page, at its live URL
+  [slug]/            blog posts, state and city pages, from WordPress
+  api/lead/          checks a lead and forwards it to GoHighLevel
 components/
-  primitives/   Button, Container, Section
-  layout/       Header, Footer
-  sections/     Hero, ServiceCards, CTABand, ContactForm
-data/           site, nav, locations (data-driven pages)
-lib/ghl.ts      GHL webhook client
-styles tokens   app/globals.css (:root CSS variables)
+  layout/            Header, Footer
+  sections/          forms, quizzes, blog, shared page sections
+  primitives/        buttons, icons
+styles/
+  base.css           site-wide defaults, in the live theme's order
+  pages/             one stylesheet per page or page family
+  components/        styles for shared sections
+data/
+  seo.json           titles and descriptions from Yoast
+  jsonld/            structured data per page
+  assessments.ts     quiz questions, scoring and result text
+lib/wp.ts            WordPress client
 ```
 
-Deploys to Vercel from `main`. Pushes come from the `myselfabhi` account.
+### Page families
+
+| Stylesheet | Pages |
+|---|---|
+| `styles/pages/audience.css` | who-we-help and its children, for-employers, for-professionals, executive, teen, mental health, recovery mentor |
+| `styles/pages/service-landing.css` | crisis-interventions, family-support-services, three of the Los Angeles pages |
+
+Every other page has its own file. Page rules are wrapped in `:where(.pg-name)`,
+which keeps them on their page without changing which rule wins.
+
+## Things to know
+
+- **Empty paragraphs matter.** `<Gap />` is an empty paragraph from the live page
+  whose margin is part of the spacing.
+- **The Los Angeles pages are not served from WordPress**, because the live site
+  rewrites their text in a way the REST API does not return.
+- **Keep WordPress requests in bulk.** The host returns errors under many
+  parallel requests. See the note at the top of `lib/wp.ts`.
+- **Images are loaded from the live WordPress site** until cutover.
+
+Deploys to Vercel from `main`.

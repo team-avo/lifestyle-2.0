@@ -1,0 +1,72 @@
+/* "Check Your Inbox" page. Sizes taken from the live page. */
+.pg-free-thanks section {
+  padding: 80px 24px 60px;
+  text-align: center;
+}
+.pg-free-thanks section > div {
+  max-width: 820px;
+  margin: 0 auto;
+}
+.pg-free-thanks .ft-next {
+  padding-top: 60px;
+  background: #f4f7f5;
+}
+.pg-free-thanks :is(h1, h2) {
+  margin-bottom: 20px;
+  color: #0f2541;
+  font-weight: 700;
+  line-height: 1;
+}
+.pg-free-thanks h2 {
+  margin-bottom: 24px;
+  font-size: 28px;
+}
+.pg-free-thanks p {
+  margin: 0;
+  color: #444;
+}
+.pg-free-thanks .ft-lead {
+  font-size: 17px;
+  line-height: 1.8;
+}
+.pg-free-thanks .ft-label {
+  margin-bottom: 4px;
+  color: #888;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+  line-height: 1.5;
+}
+.pg-free-thanks .ft-link {
+  font-size: 18px;
+  line-height: 27px;
+}
+.pg-free-thanks .ft-link a {
+  color: #0f2541;
+  font-weight: 700;
+}
+.pg-free-thanks hr {
+  width: 60%;
+  height: 1px;
+  margin: 39px 0 39px;
+  border: 0;
+  background: #cbd5e1;
+}
+.pg-free-thanks .ft-copy {
+  margin-bottom: 24px;
+  font-size: 16px;
+  line-height: 1.8;
+}
+.pg-free-thanks .ft-call,
+.pg-free-thanks .ft-call:hover {
+  display: inline-block;
+  padding: 20px 40px;
+  border-radius: 4px;
+  background: #2c3e4f;
+  color: #fff;
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1;
+  text-decoration: none;
+}

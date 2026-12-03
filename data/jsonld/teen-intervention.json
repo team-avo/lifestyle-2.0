@@ -1,0 +1,74 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Can I force my teenager into treatment?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "If they are under eighteen you can generally consent to treatment on their behalf. The practical question is different from the legal one, because cooperation and outcome are closely linked and a child who feels ambushed will dig in."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What changes when they turn eighteen?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Almost everything legally. You can no longer consent to treatment or access records. What you keep is substantial, though it rarely feels like it: money, housing, access, relationship, and the family's collective position."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Should the whole family be in the room?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Usually not for a teenager. Fewer people works better. Teenagers experience a large gathering as humiliation, and humiliation produces secrecy."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What is a 5585 hold?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The California provision covering involuntary psychiatric holds for minors. The criteria are similar to the adult 5150 provision."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "My child is nineteen and still lives at home. What are my options?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "You have no legal authority, but you have housing and money. That is usually where the conversation starts. The <a href=\"/who-we-help/parents-adult-children/\">For Parents of Adult Children</a> page describes this in more detail."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How do I choose a programme for a teenager?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Ask about licensing, accreditation, staff credentials and crisis procedure. Be cautious of anyone marketing heavily to worried parents."
+        }
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://lifestyleinterventions.com/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Teen and Young Adult Intervention",
+        "item": "https://lifestyleinterventions.com/teen-intervention/"
+      }
+    ]
+  }
+]

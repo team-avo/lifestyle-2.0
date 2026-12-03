@@ -1,0 +1,74 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What is a 5150 hold?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "A 72 hour involuntary psychiatric hold under California law, for someone who is a danger to themselves, a danger to others, or gravely disabled as a result of a mental health disorder."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I have my family member placed on a hold?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Not directly. You can request an evaluation and describe what you have observed. The decision belongs to the responding professional."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can a hold force someone into addiction treatment?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. It is a psychiatric provision, and substance use alone rarely meets the criteria."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What if they refuse help but are not in danger?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "That is the most common situation and it is where a planned conversation usually fits. Legal options in California are narrow."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do you work with mental health crises, not just addiction?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. I work with families facing substance use, alcohol concerns and mental health struggles."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What is the ACCESS line?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The Los Angeles County Department of Mental Health line on 800-854-7771, which can dispatch a mobile crisis team."
+        }
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://lifestyleinterventions.com/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Mental Health Crisis Support for Families",
+        "item": "https://lifestyleinterventions.com/mental-health-crisis/"
+      }
+    ]
+  }
+]

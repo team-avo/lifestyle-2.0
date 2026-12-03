@@ -1,0 +1,89 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Tailored Wellness Program",
+    "provider": {
+      "@type": "Organization",
+      "name": "Lifestyle Interventions",
+      "url": "https://lifestyleinterventions.com",
+      "telephone": "+1-866-826-0985",
+      "email": "info@lifestyleinterventions.com"
+    },
+    "areaServed": {
+      "@type": "City",
+      "name": "Los Angeles"
+    },
+    "description": "A private, one-on-one wellness and support service with three levels of engagement: Comprehensive Wellness Support, Intensive Wellness Support, and Integrative Longevity Support."
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What is the Tailored Wellness Program?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The Tailored Wellness Program is a personalized recovery support model from Lifestyle Interventions in Los Angeles. It combines lifestyle mentoring, clinical provider matching, and case coordination across three levels of support, adjusted to each client’s needs."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is the Tailored Wellness Program a clinical treatment program?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. TWP is a coordination and mentoring service, not a clinical treatment program. When clinical care is needed, we match you with licensed providers and coordinate the plan so everyone works together."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How is TWP different from PHP, IOP, or outpatient programs?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Traditional programs follow fixed schedules and deliver clinical hours within the program. TWP is personalized and flexible, focusing on mentoring and coordination, with clinical care provided by matched licensed professionals."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What are the three levels of support?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The levels are Comprehensive Wellness Support, Intensive Wellness Support, and Integrative Longevity Support. They differ mainly in mentoring cadence and how customized the plan is, so support can match where you are."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What is lifestyle mentoring?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Lifestyle mentoring is practical, real-world guidance focused on daily routines, accountability, and life skills. It supports the day-to-day side of recovery rather than providing clinical diagnosis or therapy."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can you coordinate with my existing therapist or doctor?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Case coordination is a core part of the program. We keep your existing providers, mentors, and family aligned around one consistent plan so nothing falls through the gaps."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do you serve clients outside Los Angeles?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Our base is Los Angeles, and many program elements can be coordinated flexibly. Reach out, and we will discuss what is possible for your situation."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How do we get started?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Call 866-826-0985 or submit a request through our contact page. We will discuss your needs, recommend a starting level, and explain the next steps clearly."
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,334 @@
+:where(.pg-family-intervention-prep-checklist-thank-you) .tg-wrap {
+  --bg: #f4fffc;
+  --bg-alt: #ffffff;
+  --ink: #333333;
+  --ink-soft: #555;
+  --sage: #9baea0;
+  --sage-deep: #7d9385;
+  --sage-tint: #eaf1ec;
+  --sage-tint2: #dde8e0;
+  --rule: #dfeae3;
+  --navy: #1F3742;
+  --warn: #c89696;
+  font-family: var(--font-open-sans), sans-serif;
+  color: var(--ink);
+}
+:where(.pg-family-intervention-prep-checklist-thank-you) .tg-wrap * {
+  box-sizing: border-box;
+}
+:where(.pg-family-intervention-prep-checklist-thank-you) .tg-wrap a {
+  color: var(--sage-deep);
+}
+:where(.pg-family-intervention-prep-checklist-thank-you) .tg-wrap a,
+:where(.pg-family-intervention-prep-checklist-thank-you) .tg-wrap a:hover {
+  text-decoration: none;
+}
+:where(.pg-family-intervention-prep-checklist-thank-you) .tg-wrap .eb {
+  font-weight: 700;
+  font-size: 13px;
+  letter-spacing: 5px;
+  color: var(--sage);
+  margin: 0px 0px 16px;
+  text-transform: uppercase;
+}
+main.pg-family-intervention-prep-checklist-thank-you .page-header {
+  display: none !important;
+}
+:where(.pg-family-intervention-prep-checklist-thank-you) .tg-hero::before {
+  content: "";
+  position: absolute;
+  width: 480px;
+  height: 480px;
+  border: 1px solid rgba(155, 174, 160, 0.25);
+  border-radius: 50%;
+  top: -240px;
+  right: -180px;
+}
+:where(.pg-family-intervention-prep-checklist-thank-you) .tg-hero::after {
+  content: "";
+  position: absolute;
+  width: 320px;
+  height: 320px;
+  border: 1px solid rgba(155, 174, 160, 0.18);
+  border-radius: 50%;
+  bottom: -160px;
+  left: -160px;
+}
+:where(.pg-family-intervention-prep-checklist-thank-you) .tg-hero-inner {
+  position: relative;
+  z-index: 2;
+  max-width: 760px;
+  margin: 0px auto;
+}
+:where(.pg-family-intervention-prep-checklist-thank-you) .tg-success {
+  width: 88px;
+  height: 88px;
+  border-radius: 50%;
+  background: var(--sage-deep);
+  display: grid;
+  place-items: center;
+  margin: 0px auto 28px;
+  box-shadow: rgba(125, 147, 133, 0.55) 0px 24px 60px -28px;
+}
+:where(.pg-family-intervention-prep-checklist-thank-you) .tg-success::before {
+  content: "✓";
+  color: rgb(255, 255, 255);
+  font-size: 44px;
+  font-weight: 700;
+  line-height: 1;
+}
+:where(.pg-family-intervention-prep-checklist-thank-you) .tg-hero h1 {
+  font-family: var(--font-lora), serif;
+  font-weight: 600;
+  font-size: 48px;
+  line-height: 1.1;
+  color: rgb(51, 51, 51);
+  margin: 0px 0px 20px;
+  letter-spacing: -0.5px;
+}
+:where(.pg-family-intervention-prep-checklist-thank-you) .tg-hero .sub {
+  font-family: var(--font-lora), serif;
+  font-style: italic;
+  font-size: 21px;
+  line-height: 1.55;
+  color: var(--ink-soft);
+  margin: 0px 0px 36px;
+}
+:where(.pg-family-intervention-prep-checklist-thank-you) .tg-cta-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: var(--sage);
+  color: rgb(255, 255, 255);
+  padding: 18px 32px;
+  border-radius: 50px;
+  font-family: var(--font-open-sans), sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: background 0.2s, transform 0.2s, box-shadow 0.2s;
+  box-shadow: rgba(125, 147, 133, 0.5) 0px 16px 32px -16px;
+}
+:where(.pg-family-intervention-prep-checklist-thank-you) .tg-cta-primary:hover {
+  background: var(--sage-deep);
+  transform: translateY(-2px);
+  color: rgb(255, 255, 255);
+}
+:where(.pg-family-intervention-prep-checklist-thank-you) .tg-divider::before {
+  content: "";
+  position: absolute;
+  width: 480px;
+  height: 480px;
+  border: 1px solid rgba(155, 174, 160, 0.2);
+  border-radius: 50%;
+  top: -240px;
+  right: -240px;
+}
+:where(.pg-family-intervention-prep-checklist-thank-you) .tg-divider::after {
+  content: "";
+  position: absolute;
+  width: 320px;
+  height: 320px;
+  border: 1px solid rgba(155, 174, 160, 0.15);
+  border-radius: 50%;
+  bottom: -160px;
+  left: -160px;
+}
+:where(.pg-family-intervention-prep-checklist-thank-you) .tg-div-inner {
+  position: relative;
+  z-index: 2;
+  max-width: 760px;
+  margin: 0px auto;
+}
+:where(.pg-family-intervention-prep-checklist-thank-you) .tg-divider h2 {
+  font-family: var(--font-lora), serif;
+  font-size: 40px;
+  font-weight: 600;
+  margin: 0px 0px 20px;
+  color: rgb(255, 255, 255);
+  line-height: 1.15;
+}
+:where(.pg-family-intervention-prep-checklist-thank-you) .tg-divider p {
+  font-size: 18px;
+  line-height: 1.65;
+  opacity: 0.85;
+  margin: 0px 0px 32px;
+}
+:where(.pg-family-intervention-prep-checklist-thank-you) .tg-btn-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  justify-content: center;
+  align-items: center;
+}
+:where(.pg-family-intervention-prep-checklist-thank-you) .tg-divider .cta-sage {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: var(--sage);
+  color: rgb(255, 255, 255);
+  padding: 16px 28px;
+  border-radius: 50px;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: background 0.2s, transform 0.2s;
+}
+:where(.pg-family-intervention-prep-checklist-thank-you) .tg-divider .cta-sage:hover {
+  background: var(--sage-deep);
+  transform: translateY(-1px);
+  color: rgb(255, 255, 255);
+}
+:where(.pg-family-intervention-prep-checklist-thank-you) .tg-divider .cta-outline {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: transparent;
+  color: var(--sage);
+  padding: 16px 28px;
+  border-radius: 50px;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  text-decoration: none;
+  border: 1.5px solid var(--sage);
+  transition: background 0.2s, color 0.2s;
+}
+:where(.pg-family-intervention-prep-checklist-thank-you) .tg-divider .cta-outline:hover {
+  background: var(--sage);
+  color: rgb(255, 255, 255);
+}
+:where(.pg-family-intervention-prep-checklist-thank-you) .tg-res .head {
+  max-width: 760px;
+  margin: 0px auto 40px;
+  text-align: center;
+}
+:where(.pg-family-intervention-prep-checklist-thank-you) .tg-res h2 {
+  font-family: var(--font-lora), serif;
+  font-weight: 600;
+  font-size: 38px;
+  line-height: 1.15;
+  color: rgb(51, 51, 51);
+  margin: 0px 0px 14px;
+}
+:where(.pg-family-intervention-prep-checklist-thank-you) .tg-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  max-width: 1180px;
+  margin: 0px auto;
+  padding: 0px 32px;
+}
+:where(.pg-family-intervention-prep-checklist-thank-you) .tg-card {
+  display: block;
+  background: rgb(255, 255, 255);
+  border: 1px solid var(--rule);
+  border-radius: 18px;
+  padding: 26px 22px;
+  text-decoration: none;
+  color: inherit;
+  transition: 0.25s;
+}
+:where(.pg-family-intervention-prep-checklist-thank-you) .tg-card:hover {
+  border-color: var(--sage);
+  transform: translateY(-4px);
+  box-shadow: rgba(125, 147, 133, 0.4) 0px 22px 50px -28px;
+  color: inherit;
+}
+:where(.pg-family-intervention-prep-checklist-thank-you) .tg-card .pico {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  background: var(--sage-tint);
+  color: var(--sage-deep);
+  display: grid;
+  place-items: center;
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 18px;
+  font-family: var(--font-lora), serif;
+}
+:where(.pg-family-intervention-prep-checklist-thank-you) .tg-card h3 {
+  font-family: var(--font-lora), serif;
+  font-size: 20px;
+  font-weight: 600;
+  margin: 0px 0px 10px;
+  color: var(--ink);
+  line-height: 1.25;
+}
+:where(.pg-family-intervention-prep-checklist-thank-you) .tg-card p {
+  font-size: 14.5px;
+  line-height: 1.55;
+  color: var(--ink-soft);
+  margin: 0px 0px 14px;
+}
+:where(.pg-family-intervention-prep-checklist-thank-you) .tg-card .arrow {
+  color: var(--sage-deep);
+  font-weight: 700;
+  font-size: 13px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+:where(.pg-family-intervention-prep-checklist-thank-you) .tg-safety .crisis-box {
+  max-width: 880px;
+  margin: 0px auto;
+  background: rgb(255, 248, 245);
+  border-left: 4px solid var(--warn);
+  padding: 24px 28px;
+  border-radius: 0px 12px 12px 0px;
+}
+:where(.pg-family-intervention-prep-checklist-thank-you) .tg-safety .crisis-box p {
+  margin: 0px;
+  font-size: 16.5px;
+  line-height: 1.7;
+  color: var(--ink);
+}
+:where(.pg-family-intervention-prep-checklist-thank-you) .tg-safety .crisis-box strong {
+  color: var(--warn);
+  font-weight: 700;
+}
+:where(.pg-family-intervention-prep-checklist-thank-you) .tg-safety .crisis-box a {
+  color: var(--sage-deep);
+  font-weight: 600;
+}
+:where(.pg-family-intervention-prep-checklist-thank-you) .tg-wrap .tg-hero,
+:where(.pg-family-intervention-prep-checklist-thank-you) .tg-wrap .tg-hero-inner,
+:where(.pg-family-intervention-prep-checklist-thank-you) .tg-wrap .tg-div-inner,
+:where(.pg-family-intervention-prep-checklist-thank-you) .tg-wrap .tg-res .head {
+  text-align: center;
+}
+:where(.pg-family-intervention-prep-checklist-thank-you) .tg-wrap .tg-divider {
+  background: #1F3742;
+  padding: 74px 24px;
+}
+:where(.pg-family-intervention-prep-checklist-thank-you) .tg-wrap .tg-divider .tg-div-inner p {
+  color: rgba(255,255,255,0.88);
+}
+:where(.pg-family-intervention-prep-checklist-thank-you) .tg-wrap .tg-hero {
+  background: linear-gradient(#eaf1ec 0%,#f4fffc 100%);
+  padding: 96px 24px 80px;
+}
+:where(.pg-family-intervention-prep-checklist-thank-you) .tg-card .arrow {
+  display: block;
+  margin-top: 16px;
+}
+:where(.pg-family-intervention-prep-checklist-thank-you) .tg-grid>p {
+  display: none !important;
+}
+:where(.pg-family-intervention-prep-checklist-thank-you) .tg-wrap .tg-res {
+  padding-top: 64px !important;
+}
+:where(.pg-family-intervention-prep-checklist-thank-you) .tg-wrap .tg-safety {
+  margin-top: 40px !important;
+}
+
+/* Adjustments */
+/* The round decorations run past the right edge, which makes the live page scroll sideways. */
+body:has(.pg-family-intervention-prep-checklist-thank-you) {
+  overflow-x: hidden;
+}

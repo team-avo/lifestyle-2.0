@@ -9,21 +9,20 @@ export const site = {
   phoneHref: "tel:8668260985",
   email: "info@lifestyleinterventions.com",
   logo: `${WP}/2025/12/2110f36c4b87b17063f0bc027b7d9ea6dd9ecea9-1024x431.png.webp`,
-  heroImage: `${WP}/2025/12/5dfbc255d3bd015cd7b759ebfc8bb187a816dc27.jpg.webp`,
   primaryCta: {
     label: "Request a Confidential Consultation",
     href: "/contact-us/",
   },
   vip: {
     heading: "VIP Access",
-    blurb:
-      "By invitation only. High-profile cases require the highest level of discretion.",
+    blurb: "By invitation only. High-profile cases require the highest level of discretion.",
+    href: "/contact-us/",
   },
   footerBlurb:
-    "Crisis intervention services for individuals and their loved ones facing mental health emergencies, from an experienced team of mental health professionals.",
+    "At Lifestyle Interventions, we help families in Los Angeles navigate mental health and substance use crises. Our experienced team guides families through their options, coordinates care with licensed providers, and supports them in deciding on the next step, with discretion at every stage.",
   legal: [
     { label: "Privacy Policy", href: "/privacy-policy/" },
     { label: "Terms of Service", href: "/terms-and-conditions/" },
   ],
-  copyright: "© 2026 Lifestyle Interventions. All rights reserved.",
+  copyright: "2026 © lifestyleinterventions | All rights reserved",
 } as const;

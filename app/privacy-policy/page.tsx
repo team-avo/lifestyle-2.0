@@ -1,12 +1,8 @@
-import type { Metadata } from "next";
 import { LegalPage } from "@/components/sections/LegalPage";
+import { seo } from "@/lib/seo";
 
 export const revalidate = 3600;
-
-export const metadata: Metadata = {
-  title: "How We Protect Your Privacy & Confidentiality",
-  description: "The Lifestyle Interventions privacy policy.",
-};
+export const metadata = seo("/privacy-policy/");
 
 export default function PrivacyPolicyPage() {
   return <LegalPage title="Privacy Policy" path="/privacy-policy/" />;

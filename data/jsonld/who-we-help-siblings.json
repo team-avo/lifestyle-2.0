@@ -1,0 +1,72 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Should I take part in my sibling's intervention?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Worth considering, because siblings carry particular credibility. It should be your choice."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is it normal to feel angry?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Anger and love coexist routinely here."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "My parents expect me to manage my sibling. What do I do?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Say clearly what you will and will not take on."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Am I more likely to develop an addiction?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Family history is one recognised risk factor among several. Speak to a qualified professional if you are concerned."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is there support for siblings?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Al-Anon and Nar-Anon are open to siblings, which many people do not realise."
+        }
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://lifestyleinterventions.com/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Who We Help",
+        "item": "https://lifestyleinterventions.com/who-we-help/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "For Siblings",
+        "item": "https://lifestyleinterventions.com/who-we-help/siblings/"
+      }
+    ]
+  }
+]

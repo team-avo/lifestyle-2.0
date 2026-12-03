@@ -1,0 +1,56 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Is the guide really free?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. The guide is completely free, with no cost and no obligation. Enter your name and email, and we will send it to you right away."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What is inside the guide?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Seven questions to ask any treatment center, why each one matters, and a one-page checklist you can use on every call."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Will someone call me after I download it?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No pressure here. We will email the guide and a couple of helpful resources. You can reach out to us whenever you are ready - the choice is yours."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is my information kept private?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. We never share your information, and we keep the form simple on purpose. Please avoid entering any personal health details."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do you work with families outside Los Angeles?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "We are based in Los Angeles and most of our work is across Greater LA. We also support families across Southern California and have worked with families nationally."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How quickly will I get the guide?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "You will receive it by email within a few minutes of signing up. If it does not arrive, check your spam folder or contact our team."
+        }
+      }
+    ]
+  }
+]

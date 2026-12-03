@@ -1,0 +1,170 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What does discreet mean for an intervention?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "It means planning the intervention so the fewest possible people need to know, choosing the setting and timing with care, and agreeing in advance on what each person will say afterward. A discreet intervention is never secrecy at the cost of safety."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I keep an intervention confidential from my loved one's employer?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Often, yes, but it depends on the situation. Treatment programs are generally bound by privacy laws, and your loved one decides who receives information through signed releases. Questions about work and leave are worth raising with HR or an employment attorney."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does rehab tell your employer?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Programs generally need written consent before sharing information with an employer or anyone else. Ask each program how its release of information works before admission, and what family will be told."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What should I ask a private treatment program about privacy?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Ask how admissions are handled, who can visit, how phones and mail work, who can access records, and what staff say to a caller who asks whether your loved one is a patient."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is private rehab for executives different from other treatment?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Private can mean many things, from a smaller setting to stricter visitor rules. Ask each program what it means by private, then compare the answers on quality and licensing, not only on discretion."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do you work with high-profile or executive families?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "I work with families whose privacy must be protected for professional, legal, or personal reasons. I don't discuss clients or share names."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do you travel for an intervention?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "I'm based in Los Angeles and travel when a situation calls for in-person intervention work."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is this guide a substitute for professional advice?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. It's general information to help you ask better questions. For legal, medical, or employment decisions, speak with the right licensed professional."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How can I get help for addiction privately, and discreet help for a family member with addiction?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Start by deciding who needs to know and who can wait. Then ask programs how they handle admissions, records, and visitors, and read every consent form before signing. A confidential family intervention can be planned with the same care."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How do I keep rehab private?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Ask the program what staff say when someone calls to ask whether your loved one is a patient, who can see records, and what you are asked to sign. Share the plan with as few people as possible, and agree on what each person will say."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Will my employer find out about rehab, and can I go to rehab without my boss knowing?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Programs generally need written consent before sharing information with an employer. Time away from work can still raise questions, so many people plan what to say, and when, with HR or an employment attorney. Whether you can go without your boss knowing depends on the length of care and the leave you need."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What does privacy in addiction treatment cover?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Privacy in addiction treatment covers who knows your loved one is a patient, who can see records, and what is shared with family. Programs are generally bound by privacy laws. HIPAA rehab confidentiality rules apply broadly, and 42 CFR Part 2 rehab confidentiality rules apply to many substance use programs. Ask a private rehab how its release of information works, and what family will be told."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is confidential addiction treatment the same as private rehab?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Not always. Confidential addiction treatment and confidential rehab usually refer to how information is protected. Discreet addiction treatment and private addiction treatment in Los Angeles often refer to the setting. Ask each program what it means, and what you'd be told about visitors, phones, and records."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is there confidential treatment for executives and professionals?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Many programs offer private rehab for executives, with smaller settings and stricter visitor rules. They also market confidential addiction help for professionals. Compare them on licensing, clinical quality, and fit, not only discretion. I can help you compare options privately."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can you plan an intervention for a high-functioning alcoholic or addict?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. A person can look successful and still be struggling privately. A high-functioning addict intervention or a high-functioning alcoholic intervention is planned with extra attention to work, reputation, and denial. The goal is a calm, prepared conversation."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do you offer a private interventionist for executives or business owners?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "I'm a Los Angeles interventionist who plans private interventions for executives, business owners, and other families whose roles make privacy essential, with discretion at every step. An intervention for a business owner gets the same preparation, with extra care around work."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is there a discreet interventionist near me?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "If you're in Los Angeles County, yes. I'm a discreet interventionist based in Los Angeles, and I travel when a situation calls for in-person work. If you're searching for a private interventionist near me in another city, ask how they protect privacy and who will know your family's name."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What are concierge addiction services?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Concierge addiction services mean one point of contact who coordinates the parts of a crisis, such as the intervention, treatment placement, travel, and follow-up, so the family isn't managing it alone. Lifestyle Interventions offers that kind of coordination."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How do I keep an intervention confidential?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Limit the invitation list, meet in a private setting, agree on one message, and ask everyone to keep the plan to themselves. Prepare for the chance that someone talks anyway. A professional can help you plan for it."
+        }
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "speakable": {
+      "@type": "SpeakableSpecification",
+      "cssSelector": [
+        "[data-speakable]"
+      ]
+    }
+  }
+]

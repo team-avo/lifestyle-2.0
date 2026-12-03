@@ -1,0 +1,74 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Can this be arranged without colleagues knowing?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Usually a great deal can be contained with planning. I will be specific about what can and cannot, rather than promising more than I can hold."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can treatment be arranged outside Los Angeles?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes, and for professional families that is often the better option."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What about a professional licence?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Reporting obligations vary by profession and jurisdiction. That is a question for your own counsel or licensing body, not for me. I can tell you what an intervention can practically do, and how it fits around that."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do you sign confidentiality agreements?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Written confidentiality arrangements are discussed on the first call. The specific policy wording is being finalised; I would rather describe it correctly in conversation than approximate it here."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How quickly can this be arranged?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Say on the first call if it is time sensitive. Availability varies."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is this different from a standard intervention?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The method is the same. The planning around privacy, timing and logistics is more involved, and that is what the first call is for."
+        }
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://lifestyleinterventions.com/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Interventions for Executives and Professionals",
+        "item": "https://lifestyleinterventions.com/executive-interventions/"
+      }
+    ]
+  }
+]

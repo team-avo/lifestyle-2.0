@@ -1,0 +1,82 @@
+.ph {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 55vh;
+  padding: 150px 0;
+  background: #31434d center / cover no-repeat;
+  text-align: center;
+}
+.ph::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, #31434d 50%, #798f80 100%);
+  opacity: 0.9;
+}
+.ph-inner {
+  position: relative;
+  width: calc(100% - 400px);
+  max-width: 880px;
+}
+/* The site-wide phone rule for h1 uses !important, so these have to as well. */
+.ph h1 {
+  color: #e8fdc4;
+  font-family: var(--font-lora), sans-serif;
+  font-size: 65px !important;
+  font-weight: 600;
+  line-height: 82px !important;
+}
+.ph .pill {
+  margin-top: 30px;
+}
+.ph-post::before {
+  background: linear-gradient(180deg, #000 50%, #798f80 100%);
+}
+.ph-post .ph-inner {
+  width: calc(100% - 20px);
+  max-width: 1340px;
+}
+.ph-post h1 {
+  color: #fff;
+  font-family: var(--font-lora), serif;
+  font-size: 48px !important;
+  line-height: 1.2 !important;
+}
+@media (max-width: 1024px) {
+  .ph {
+    padding: 60px 0;
+  }
+  .ph-inner {
+    width: calc(100% - 100px);
+  }
+  .ph h1 {
+    font-size: 55px !important;
+  }
+  .ph-post h1 {
+    font-size: 40px !important;
+  }
+}
+@media (max-width: 767px) {
+  .ph {
+    padding: 50px 10px;
+  }
+  .ph-inner {
+    width: 100%;
+  }
+  .ph h1 {
+    font-size: 35px !important;
+    line-height: 40px !important;
+  }
+  .ph-post .ph-inner {
+    padding: 0 10px;
+  }
+  .ph-post h1 {
+    font-size: clamp(28px, 8vw, 48px) !important;
+    line-height: 1.2 !important;
+  }
+  .ph .pill {
+    margin-top: 20px;
+  }
+}

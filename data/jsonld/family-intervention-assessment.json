@@ -1,0 +1,64 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Is this assessment really confidential?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Your answers are stored in your own browser on your own device. They are not sent to me, and I cannot see them unless you choose to share them."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How is my result calculated?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Each answer is worth a simple number: never is 0, rarely is 1, often is 2, and frequently is 3. Those numbers are added up across the 18 questions, giving a total between 0 and 54, which falls into one of four ranges. It is a straightforward frequency count of things you told me, not a clinical or diagnostic measure, and there is no validated research instrument behind it."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does a high result mean I have done something wrong?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. Almost everything on this list is something a loving person does for someone they are worried about. A high total usually means you have been holding a great deal on your own for a long time. It is a description of your situation, not a judgement of you."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What happens after I get my result?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Nothing automatic. You will see your result and some suggestions on the page. You can print it, keep it, or close the page. Whether you contact me is entirely your decision."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Will someone call me after I take it?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Only if you ask. There is no form to complete in order to see your result, and I do not receive your answers."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is this a diagnosis?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. This assessment does not diagnose any medical or mental health condition, in you or in anyone else, and it is not a replacement for evaluation by a licensed professional."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do you work with families outside Los Angeles?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. I am based in Los Angeles and work with families across the United States, travelling where that is the right approach and coordinating remotely where it is not."
+        }
+      }
+    ]
+  }
+]

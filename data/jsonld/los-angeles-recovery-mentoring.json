@@ -1,0 +1,120 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Recovery Mentoring",
+    "serviceType": "Recovery Mentoring",
+    "description": "Long-arc professional recovery mentoring for people in long-term recovery from substance use or mental health challenges. Provided in person across Greater Los Angeles and by secure video for families across the United States.",
+    "provider": {
+      "@type": "Organization",
+      "name": "Lifestyle Interventions",
+      "url": "https://lifestyleinterventions.com/",
+      "telephone": "+1-866-826-0985",
+      "areaServed": {
+        "@type": "Country",
+        "name": "United States"
+      }
+    },
+    "areaServed": [
+      {
+        "@type": "City",
+        "name": "Los Angeles"
+      },
+      {
+        "@type": "Country",
+        "name": "United States"
+      }
+    ],
+    "audience": {
+      "@type": "Audience",
+      "audienceType": "Families and individuals in long-term recovery"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Is recovery mentoring the same as therapy?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Recovery mentoring is distinct from clinical therapy and from peer sponsorship, though it can work alongside both. No. Therapy is clinical work performed by licensed mental health clinicians. Recovery mentoring is a professional accountability practice focused on the daily mechanics of life in recovery. The two are complementary. Most of our mentoring clients also have a therapist, and we coordinate with that therapist within the bounds of what the client consents to."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is recovery mentoring the same as having an AA sponsor?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. Sponsorship is a peer relationship between two people in recovery, structured around working the steps of a specific program. It is voluntary, unpaid, and based on shared experience. Recovery mentoring is a professional relationship structured around the broader work of life in recovery. The two can and often do coexist; they do different things."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How long does recovery mentoring last?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "There is no fixed length. Many clients work with us intensively for three to six months after a transition (treatment discharge, relapse, life crisis), then taper to monthly check-ins, then taper again to occasional contact. Some clients keep some form of relationship with us for years. The cadence changes; the door stays open."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How often do we meet?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Usually weekly or twice weekly, but sometimes more often in the early months, depending on the situation. Sessions are in person across Greater Los Angeles when possible, and by secure video for out-of-area clients or when travel makes in-person impractical. As stability builds, we taper."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do you coordinate with my therapist or doctor?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes, with your consent. The best outcomes happen when the clinical team, the mentor, and (where appropriate) the family are working from the same picture. We never bypass the clinical providers; we work within the client's consent and the clinician's scope."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does insurance cover recovery mentoring?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Generally no. Recovery mentoring is paid directly by the client or family. We discuss fees transparently in the initial consultation, with no obligation to proceed."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do you only work in Los Angeles?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. We are based in Los Angeles and meet clients in person across LA County. For families across the United States, we provide recovery mentoring by secure video, with periodic in-person sessions when situations allow."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How do I get started?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Call 866-826-0985 or request a confidential consultation. The first conversation is at no cost and carries no obligation."
+        }
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://lifestyleinterventions.com/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Recovery Mentoring in Los Angeles"
+      }
+    ]
+  }
+]

@@ -1,0 +1,80 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Can I make my husband or wife stop drinking?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. You cannot control another adult's drinking. You can change what surrounds it, which often changes the pressure they feel to address it."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Should I threaten to leave?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Only if you mean it. An ultimatum you will not act on teaches that your limits can be waited out."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "They are functioning fine at work. Is it still a problem?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "It can be. Functioning describes their output, not their relationship with alcohol."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is it enabling to pay the bills?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "It depends what the payment protects. Keeping a household running is not the same as covering the specific consequences of drinking."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Should I stage an intervention myself?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "I would not advise it without guidance. A spouse has the most to lose if it goes badly."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What if they refuse?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Refusal is common at first and rarely final. What matters is whether you stay consistent afterwards."
+        }
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://lifestyleinterventions.com/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Who We Help",
+        "item": "https://lifestyleinterventions.com/who-we-help/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "For Spouses and Partners",
+        "item": "https://lifestyleinterventions.com/who-we-help/spouses/"
+      }
+    ]
+  }
+]

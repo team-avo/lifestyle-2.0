@@ -1,0 +1,86 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Intervention Models: A Guide to How Family Interventions Work",
+    "description": "How the main intervention models (Johnson and Invitational) work, how they differ, and how families can decide which one fits.",
+    "author": {
+      "@type": "Person",
+      "name": "Chris Howard",
+      "url": "https://lifestyleinterventions.com/about/"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Lifestyle Interventions",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://lifestyleinterventions.com/wp-content/uploads/2025/04/Lifestyle-Logo-2025.png"
+      }
+    },
+    "datePublished": "2026-06-18",
+    "dateModified": "2026-06-18",
+    "mainEntityOfPage": "https://lifestyleinterventions.com/intervention-models/"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What are the main intervention models?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The two main approaches are the Johnson Model and the Invitational Model. The Johnson Model is a direct, confrontational intervention, usually held without the person's prior knowledge. The Invitational Model is a non-confrontational approach that includes the person from the start, with no surprise."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How is the Johnson Model different from the Invitational Model?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The Johnson Model is a single, planned confrontation, usually held without the person's prior knowledge. The Invitational Model includes the person from the start, is transparent, and avoids the element of surprise. They differ mainly in tone, pace, and whether the person is involved from the beginning."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is a confrontational intervention a good idea?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "A confrontational approach can help when denial is strong and time is short. Research also shows many families find it hard to follow through, which is why invitational models were developed. A professional can help you weigh the tradeoffs."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do I need a professional interventionist?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "A trained interventionist is strongly recommended for any model. They help you choose an approach, prepare the family, guide the process, and manage the emotions involved, which improves both safety and the chance of a good outcome."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can intervention models be combined?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Many interventionists blend elements of different models to fit a family's situation. For example, an invitational approach may be paired with the clear, prepared structure of a Johnson-style meeting if needed."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What happens after a loved one agrees to treatment?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The next step is entering an appropriate treatment program, followed by ongoing recovery support. Choosing the right treatment center is an important decision, and our free family guide can help you evaluate options."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How do we get started in Los Angeles?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Call 866-826-0985 or submit a request through our contact page. We will discuss your situation and help you understand which approach may fit your family."
+        }
+      }
+    ]
+  }
+]

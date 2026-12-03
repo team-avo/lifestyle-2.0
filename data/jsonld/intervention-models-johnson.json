@@ -1,0 +1,94 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "The Johnson Model of Intervention: How It Works",
+    "description": "How the Johnson Model of intervention works, where it helps, and the honest tradeoffs every family should understand before choosing it.",
+    "author": {
+      "@type": "Person",
+      "name": "Chris Howard",
+      "url": "https://lifestyleinterventions.com/about/"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Lifestyle Interventions",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://lifestyleinterventions.com/wp-content/uploads/2025/04/Lifestyle-Logo-2025.png"
+      }
+    },
+    "datePublished": "2026-06-18",
+    "dateModified": "2026-06-18",
+    "mainEntityOfPage": "https://lifestyleinterventions.com/intervention-models/johnson/"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What is the Johnson Model of intervention?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The Johnson Model is a direct, structured intervention in which family and close friends, guided by a professional interventionist, confront a loved one about their substance use and present an immediate path into treatment."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Who created the Johnson Model?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Dr. Vernon Johnson, an Episcopal priest, developed the model in the 1960s and described it in his 1973 book I'll Quit Tomorrow."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is a Johnson intervention a surprise?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Usually, yes. The meeting is typically planned in advance without the person's prior knowledge."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is the Johnson Model confrontational?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The Johnson Model emphasizes a unified, caring, and prepared approach rather than confrontation for its own sake. It is direct and confrontational, but Johnson designed it to be led by care rather than blame."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What happens if the person refuses treatment?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The family states the consequences they prepared in advance, such as changes to support or contact."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How is the Johnson Model different from the Invitational Model?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The Johnson Model is one of several recognized approaches to intervention used today. The Johnson Model is a single, planned intervention, often a surprise. The Invitational Model includes the person from the start."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do we need a professional interventionist?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "A trained interventionist is strongly recommended."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How do we get started in Los Angeles?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Call 866-826-0985 or submit a request through our contact page."
+        }
+      }
+    ]
+  }
+]

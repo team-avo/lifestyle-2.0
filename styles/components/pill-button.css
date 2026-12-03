@@ -1,0 +1,62 @@
+.pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  border-radius: 50px;
+  font-family: var(--font-open-sans), sans-serif;
+  font-weight: 700;
+  line-height: 1;
+  text-align: center;
+  text-decoration: none;
+  transition: all 0.3s;
+}
+.pill svg {
+  flex: none;
+  width: 1em;
+  height: auto;
+}
+.pill-navy,
+.pill-navy:hover {
+  background: #1f3742;
+  color: #fff;
+}
+.pill-sage,
+.pill-sage:hover {
+  background: #9baea0;
+  color: #fff;
+}
+.pill-lime,
+.pill-lime:hover {
+  background: #e8fdc4;
+  color: #000;
+}
+.pill-sm {
+  padding: 12px 24px;
+  font-size: 14px;
+}
+.pill-md {
+  padding: 15px 25px;
+  font-size: 14px;
+}
+.pill-lg {
+  padding: 15px 25px;
+  font-size: 18px;
+}
+.pill-xl {
+  padding: 15px 25px;
+  font-size: 22px;
+}
+@media (max-width: 767px) {
+  .pill-md {
+    padding: 15px 13px;
+  }
+  .pill-lg {
+    padding: 15px 20px;
+    font-size: 14px;
+  }
+  .pill-xl {
+    padding: 15px 13px;
+    font-size: 15px;
+  }
+}

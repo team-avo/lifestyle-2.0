@@ -1,0 +1,26 @@
+/* Section headings shared by the home, Advisory, Contact and Blog pages. */
+.kicker {
+  margin: 0;
+  color: #9baea0;
+  font-family: var(--font-lato), sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 5.2px;
+  line-height: 24px;
+  text-transform: uppercase;
+}
+.title-xl {
+  margin: 20px 0 0;
+  color: #333;
+  font-family: var(--font-lora), sans-serif;
+  font-size: 52px;
+  font-weight: 600;
+  line-height: 51px;
+}
+.copy-lg {
+  margin: 20px 0 0;
+  color: #333;
+  font-family: var(--font-open-sans), sans-serif;
+  font-size: 18px;
+  line-height: 32px;
+}

@@ -1,0 +1,618 @@
+/* Homepage. Sizes and breakpoints (1024 / 767) taken from the live page. */
+.pg-home section {
+  position: relative;
+}
+.hm-phone-only {
+  display: none;
+}
+
+/* Hero */
+.hm-hero {
+  padding: 150px 200px;
+  background: url("https://lifestyleinterventions.com/wp-content/uploads/2025/12/5dfbc255d3bd015cd7b759ebfc8bb187a816dc27.jpg.webp")
+    center / cover no-repeat;
+}
+.hm-hero::before,
+.hm-wellness::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  opacity: 0.9;
+}
+.hm-hero::before {
+  background: linear-gradient(180deg, #31434d 50%, #798f80 100%);
+}
+.hm-hero-inner {
+  position: relative;
+  max-width: 880px;
+  margin: 0 auto;
+  text-align: center;
+}
+.hm-pill-row {
+  height: 24px;
+  line-height: 24px;
+}
+.hm-pill {
+  padding: 6px 10px 6px 3px;
+  border: 1px solid #81938d;
+  border-radius: 30px;
+  background: #1c2833;
+  color: #fff;
+  font-family: var(--font-open-sans), sans-serif;
+  font-size: 14px;
+  line-height: 1;
+}
+.hm-pill span {
+  margin-right: 10px;
+  padding: 3px 10px;
+  border-radius: 20px;
+  background: #81938d;
+}
+.pg-home .hm-hero h1 {
+  margin: 20px 0 0;
+  color: #e8fdc4;
+  font-family: var(--font-lora), sans-serif;
+  font-size: 65px !important;
+  font-weight: 600;
+  line-height: 82px !important;
+}
+.hm-hero p {
+  margin: 20px 0 50px;
+  color: #fff;
+  font-family: var(--font-open-sans), sans-serif;
+  font-size: 21px;
+  line-height: 1.6;
+}
+
+/* Signature services */
+.hm-services {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  width: calc(100% - 200px);
+  max-width: 1360px;
+  margin: 0 auto;
+  padding: 100px 0;
+}
+.hm-intro {
+  width: 68%;
+  margin-bottom: 20px;
+  padding: 20px;
+  text-align: center;
+}
+.hm-card {
+  position: relative;
+  width: 30%;
+  min-height: 555px;
+  margin: 15px;
+  padding-bottom: 30px;
+  border-radius: 12px;
+  box-shadow: 0 0 10px 0 rgba(0, 0, 0, 0.14);
+}
+.hm-card img {
+  display: block;
+  width: 100%;
+  height: 285px;
+  border-radius: 12px 12px 0 0;
+  object-fit: cover;
+  object-position: bottom center;
+}
+.hm-card h2,
+.hm-card p {
+  margin: 20px 0 0;
+  padding: 0 15px;
+  color: #333;
+}
+.hm-card h2 {
+  font-family: var(--font-lora), sans-serif;
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 32px;
+}
+.hm-card p {
+  font-family: var(--font-open-sans), sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+}
+.hm-card .pill {
+  position: absolute;
+  bottom: 30px;
+  left: 15px;
+}
+
+/* Advisory */
+.hm-advisory {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding: 100px max(100px, calc((100% - 1360px) / 2));
+  background: #f4fffc;
+}
+.hm-advisory-intro {
+  width: 100%;
+  margin-bottom: 20px;
+  padding: 20px;
+  text-align: center;
+}
+.hm-adv-text,
+.hm-adv-img {
+  width: 50%;
+}
+.hm-adv-services {
+  padding-top: 80px;
+}
+.hm-adv-framework {
+  margin-top: 30px;
+  padding: 80px 0 0 40px;
+}
+.hm-adv-img {
+  padding: 10px;
+}
+.hm-adv-img-2 {
+  margin-top: 30px;
+}
+.hm-adv-img img {
+  display: block;
+  width: 100%;
+  border-radius: 12px 12px 0 0;
+}
+.hm-dot {
+  position: relative;
+  z-index: 0;
+  margin: 0;
+  color: #333;
+  font-family: var(--font-lora), sans-serif;
+  font-size: 32px;
+  font-weight: 600;
+  line-height: 32px;
+}
+.hm-dot::before {
+  content: "";
+  position: absolute;
+  top: -11px;
+  left: -18px;
+  z-index: -1;
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  background: #e8fdc4;
+}
+.hm-adv-text ul {
+  margin: 20px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.hm-adv-text li {
+  color: #333;
+  font-family: var(--font-inter), sans-serif;
+  font-size: 16px;
+  line-height: 25px;
+}
+.hm-adv-text li + li {
+  margin-top: 16px;
+}
+.hm-adv-framework li {
+  padding-left: 18px;
+  line-height: 28px;
+  text-indent: -18px;
+}
+
+/* Wellness band */
+.hm-wellness {
+  padding: 120px 120px 140px;
+  background: url("https://lifestyleinterventions.com/wp-content/uploads/2025/12/dca1c2701e3822.jpg.webp") center / cover
+    no-repeat;
+  text-align: center;
+}
+.hm-wellness::before {
+  background: #1f3742;
+}
+.hm-wellness-inner {
+  position: relative;
+}
+.hm-wellness .kicker {
+  color: #e8fdc4;
+  font-size: 20px;
+  letter-spacing: 6.4px;
+}
+.hm-wellness-title {
+  margin: 20px 0 0;
+  color: #fff;
+  font-family: var(--font-lora), sans-serif;
+  font-size: 64px;
+  font-weight: 600;
+  line-height: 62px;
+}
+.hm-wellness p {
+  margin: 20px 0 50px;
+  color: #fff;
+  font-family: var(--font-open-sans), sans-serif;
+  font-size: 22px;
+  line-height: 32px;
+}
+
+/* About */
+.hm-about {
+  display: flex;
+  padding: 100px max(100px, calc((100% - 1360px) / 2));
+  background: #f4fffc;
+}
+.hm-about-img {
+  position: relative;
+  z-index: 1;
+  width: 50%;
+  text-align: center;
+}
+.hm-about-img::before {
+  content: "";
+  position: absolute;
+  top: 22%;
+  left: -8%;
+  z-index: -1;
+  width: 227px;
+  height: 227px;
+  background: url("https://lifestyleinterventions.com/wp-content/uploads/2025/12/Icons.png") center / cover;
+}
+.hm-about-img img {
+  display: inline-block;
+  width: 485px;
+  border-radius: 12px 12px 0 0;
+  vertical-align: middle;
+}
+.hm-about-text {
+  width: 50%;
+  padding: 10px;
+}
+.hm-box {
+  margin-top: 20px;
+  padding: 15px 18px;
+  border-radius: 8px;
+  background: #9baea0;
+  color: #fff;
+  font-family: var(--font-open-sans), sans-serif;
+  font-size: 18px;
+  line-height: 32px;
+}
+.hm-box b {
+  font-size: 20px;
+}
+.hm-box p {
+  margin: 0;
+}
+
+/* Videos */
+.hm-videos {
+  padding: 64px 20px;
+  background: #f4f7f6;
+}
+.hm-videos-inner {
+  max-width: 1120px;
+  margin: 0 auto;
+  text-align: center;
+}
+.hm-videos h2 {
+  margin: 0 0 12px;
+  color: #31434d;
+  font-family: var(--font-lora), Georgia, serif;
+  font-size: clamp(27px, 4vw, 36px);
+  font-weight: 600;
+}
+.hm-videos-inner > p {
+  max-width: 730px;
+  margin: 0 auto;
+  color: #5a6b6f;
+  font-family: var(--font-open-sans), sans-serif;
+  font-size: 21px;
+  line-height: 1.6;
+}
+.vc-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 26px;
+  margin-top: 38px;
+}
+.vc,
+.vc:hover,
+.vc:focus {
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  text-align: left;
+  white-space: normal;
+}
+button.vc {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.vc-thumb {
+  position: relative;
+  display: block;
+  width: 100%;
+  padding-top: 56.25%;
+  overflow: hidden;
+  border-radius: 14px;
+  background: #000 center / cover no-repeat;
+  box-shadow: 0 8px 24px rgba(20, 40, 45, 0.16);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.vc:hover .vc-thumb,
+.vc:focus-visible .vc-thumb {
+  box-shadow: 0 14px 34px rgba(20, 40, 45, 0.24);
+  transform: translateY(-4px);
+}
+.vc:focus-visible {
+  border-radius: 16px;
+  outline: 3px solid #2c3e50;
+  outline-offset: 4px;
+}
+.vc-play {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.vc-play svg {
+  filter: drop-shadow(0 2px 6px rgba(0, 0, 0, 0.4));
+  transition: transform 0.2s;
+}
+.vc:hover .vc-play svg {
+  transform: scale(1.08);
+}
+.vc-thumb iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+.vc h3 {
+  margin: 15px 2px 4px;
+  color: #31434d;
+  font-family: var(--font-open-sans), sans-serif;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+.vc-channel {
+  display: block;
+  margin: 0 2px;
+  color: #7a8a8e;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+/* Closing call to action */
+.hm-cta {
+  display: flex;
+  align-items: center;
+  width: calc(100% - 200px);
+  max-width: 1360px;
+  margin: 0 auto;
+  padding: 100px 0;
+}
+.hm-cta-text {
+  width: 50%;
+  margin-bottom: 20px;
+  padding: 20px;
+}
+.hm-cta .copy-lg {
+  margin-bottom: 50px;
+}
+.hm-cta-img {
+  width: 50%;
+  padding: 10px;
+}
+.hm-cta-img img {
+  display: block;
+  width: 100%;
+  border-radius: 12px 12px 0 0;
+}
+.hm-rule {
+  height: 2px;
+  margin: 0 0 20px;
+  border: 0;
+  background: #cbd5e1;
+}
+
+@media (max-width: 1024px) {
+  .hm-hero {
+    padding: 60px 50px;
+  }
+  .pg-home .hm-hero h1 {
+    font-size: 55px !important;
+  }
+  .hm-services {
+    width: 100%;
+    padding: 60px 0;
+  }
+  .hm-intro {
+    width: 80%;
+  }
+  .hm-card {
+    width: 29%;
+    min-height: 600px;
+    margin: 10px;
+  }
+  .hm-card:nth-of-type(1) {
+    width: 30%;
+  }
+  .hm-advisory {
+    padding: 60px 0 40px;
+  }
+  .hm-adv-services {
+    padding: 0 0 0 20px;
+  }
+  .hm-adv-framework {
+    padding: 0 20px 0 0;
+  }
+  .hm-wellness {
+    padding: 80px 60px 100px;
+  }
+  .hm-wellness .kicker {
+    font-size: 18px;
+  }
+  .hm-wellness-title {
+    font-size: 55px;
+  }
+  .hm-wellness p {
+    font-size: 17px;
+  }
+  .hm-about {
+    padding: 60px 20px;
+  }
+  .hm-about .kicker {
+    letter-spacing: 0;
+  }
+  .hm-cta {
+    width: 100%;
+    padding: 60px 0;
+  }
+}
+
+@media (max-width: 820px) {
+  .vc-grid {
+    grid-template-columns: 1fr;
+    max-width: 460px;
+    margin-right: auto;
+    margin-left: auto;
+  }
+}
+
+@media (max-width: 767px) {
+  .hm-wide-only {
+    display: none;
+  }
+  .hm-phone-only {
+    display: block;
+  }
+  .pg-home .title-xl {
+    font-size: 25px;
+  }
+  .pg-home .copy-lg {
+    font-size: 16px;
+    line-height: 24px;
+  }
+  .hm-hero {
+    padding: 50px 10px;
+  }
+  .pg-home .hm-hero h1 {
+    margin-bottom: 40px;
+    font-size: 25px !important;
+    line-height: 36px !important;
+  }
+  .hm-hero p {
+    display: none;
+  }
+  .hm-services {
+    flex-direction: column;
+    padding: 30px 0 50px;
+  }
+  .hm-intro {
+    width: 100%;
+    margin-bottom: 0;
+  }
+  .hm-card,
+  .hm-card:nth-of-type(1) {
+    width: calc(100% - 20px);
+    min-height: 525px;
+  }
+  .hm-card:nth-of-type(2) {
+    min-height: 560px;
+  }
+  .hm-advisory {
+    flex-direction: column;
+    flex-wrap: nowrap;
+    padding: 30px 0 50px;
+  }
+  /* On phones the second photo sits below its text, as on the live page. */
+  .hm-adv-img-2 {
+    order: 1;
+    margin: 20px 0 10px;
+  }
+  .hm-adv-cta {
+    order: 2;
+  }
+  .hm-advisory .title-xl {
+    line-height: 30px;
+  }
+  .hm-adv-text,
+  .hm-adv-img {
+    width: auto;
+  }
+  .hm-adv-services {
+    margin: 10px 25px 0;
+    padding: 0;
+  }
+  .hm-adv-framework {
+    margin: 10px 15px 0;
+    padding: 0 10px;
+  }
+  .hm-adv-img-1 {
+    margin-top: 20px;
+  }
+  .hm-dot {
+    font-size: 25px;
+  }
+  .hm-adv-cta {
+    margin-top: 20px;
+    text-align: center;
+  }
+  .hm-wellness {
+    padding: 40px 10px 60px;
+  }
+  .hm-wellness .kicker {
+    font-size: 16px;
+    letter-spacing: 4px;
+  }
+  .hm-wellness-title {
+    font-size: 30px;
+    line-height: 35px;
+  }
+  .hm-wellness p {
+    font-size: 16px;
+    line-height: 24px;
+  }
+  .hm-about {
+    display: block;
+    padding: 30px 0;
+  }
+  .hm-about-img,
+  .hm-about-text {
+    width: auto;
+    padding: 10px;
+  }
+  .hm-about .kicker,
+  .hm-about .title-xl,
+  .hm-about .copy-lg {
+    text-align: center;
+  }
+  .hm-about .title-xl {
+    line-height: 30px;
+  }
+  .hm-about .copy-lg,
+  .hm-box {
+    font-size: 16px;
+    line-height: 30px;
+  }
+  .hm-cta {
+    display: block;
+    padding: 20px 0 30px;
+  }
+  .hm-cta-text,
+  .hm-cta-img {
+    width: auto;
+  }
+  .hm-cta-text {
+    text-align: center;
+  }
+  .hm-cta .copy-lg {
+    margin-bottom: 30px;
+    font-size: 16px;
+    line-height: 30px;
+  }
+}

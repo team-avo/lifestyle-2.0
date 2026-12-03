@@ -1,5 +1,9 @@
 // Which WordPress pages are served straight from WP (headless) at their live URL.
 // Everything else on the site is a hand-built page under app/.
+//
+// The /los-angeles/* pages are hand-built on purpose: the live site rewrites
+// their text with a server-side snippet that the REST API never runs, so the
+// API returns older copy than visitors see.
 
 /** Top-level WP pages rendered by app/[slug]/page.tsx, besides the blog posts. */
 export function isWpTopLevelPage(path: string): boolean {
@@ -8,7 +12,6 @@ export function isWpTopLevelPage(path: string): boolean {
     [
       "/intervention-services-malibu/",
       "/grant-overmire/",
-      "/free-guide-thank-you/",
       "/treatment-guide-thank-you/",
     ].includes(path)
   );
@@ -19,8 +22,3 @@ export function isWpTopLevelPage(path: string): boolean {
  * Legal text must match the live site word for word.
  */
 export const WP_CONTENT_ONLY_PATHS = ["/privacy-policy/", "/terms-and-conditions/"];
-
-/** Nested WP pages rendered by app/los-angeles/[service]/page.tsx. */
-export function isWpLosAngelesPage(path: string): boolean {
-  return /^\/los-angeles\/[a-z0-9-]+\/$/.test(path);
-}

@@ -1,0 +1,120 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Family Support Services",
+    "serviceType": "Family Support Services",
+    "description": "Professional family support services for the family members of someone struggling with substance use, mental health, or recovery. Provided in person across Greater Los Angeles and by secure video for families across the United States.",
+    "provider": {
+      "@type": "Organization",
+      "name": "Lifestyle Interventions",
+      "url": "https://lifestyleinterventions.com/",
+      "telephone": "+1-866-826-0985",
+      "areaServed": {
+        "@type": "Country",
+        "name": "United States"
+      }
+    },
+    "areaServed": [
+      {
+        "@type": "City",
+        "name": "Los Angeles"
+      },
+      {
+        "@type": "Country",
+        "name": "United States"
+      }
+    ],
+    "audience": {
+      "@type": "Audience",
+      "audienceType": "Families of someone struggling with substance use, mental health, or recovery"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Is family support the same as family therapy?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. Family therapy is clinical work performed by licensed family therapists, focused on trauma, relational patterns, and mental health. Family support services are professional coaching, education, and accountability for the family system, focused on practical week-to-week change. Many families work with both at the same time."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do all family members need to be involved?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. We work with whatever family configuration is realistic. Some families engage us through one or two designated members who do the bulk of the work. Others bring in the whole family for periodic sessions. The structure is shaped by the situation, not by a fixed program."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What if my loved one is not in recovery yet?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Family support services are useful at every stage. We work with families whose loved one is in active substance use, in treatment, in early recovery, in long-term recovery, or somewhere in between. The work changes depending on where the person is, but the family’s need for support is constant."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How is this different from Al-Anon or Nar-Anon?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Al-Anon, Nar-Anon, and similar mutual support groups are peer-based, voluntary fellowships with their own programs and steps. They are valuable resources and many of our clients attend them. Family support services are professional, with a credentialed practitioner, and focused on practical coaching rather than a defined program. The two often work well together."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do you work with adult children of alcoholics or addicts?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Adult children of parents in active substance use face a specific situation with its own patterns. The first call clarifies whether this work is the right fit for your situation."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How long does family support last?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "There is no fixed length. Many families work with us intensively for three to six months after a precipitating event (an intervention, a treatment admission, a relapse), then taper to monthly check-ins, then taper again to occasional contact. The door stays open for years in most cases."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can you help a family that has lost someone to addiction?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Grief alongside an ongoing family situation is a serious context. The first call clarifies whether our work is the right fit for your situation."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How do I get started?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Call 866-826-0985 or request a confidential consultation. The first conversation is at no cost and carries no obligation."
+        }
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://lifestyleinterventions.com/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Family Support Services in Los Angeles"
+      }
+    ]
+  }
+]

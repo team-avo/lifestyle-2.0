@@ -1,46 +1,46 @@
-import type { Metadata } from "next";
-import { Section, Eyebrow } from "@/components/primitives/Section";
-import { LeadForm } from "@/components/sections/LeadForm";
+import "@/styles/components/headings.css";
+import "@/styles/pages/contact-us.css";
+import { PhoneIcon } from "@/components/primitives/icons";
+import { ContactForm } from "@/components/sections/ContactForm";
+import { PageHero } from "@/components/sections/PageHero";
 import { site } from "@/data/site";
+import { lato } from "@/lib/fonts";
+import { seo } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Intervention & Recovery Support Team",
-  description:
-    "Request a confidential consultation with the Lifestyle Interventions team.",
-};
+export const metadata = seo("/contact-us/");
 
 export default function ContactPage() {
   return (
-    <Section className="pt-20">
-      <div className="grid gap-12 lg:grid-cols-2">
-        <div>
-          <Eyebrow>Let&apos;s Start Talking</Eyebrow>
-          <h1 className="text-4xl text-ink sm:text-5xl">Contact Us</h1>
-          <h2 className="mt-6 text-2xl text-ink">Get in Touch. We&apos;re Here for You.</h2>
-          <p className="mt-4 text-muted">
-            Our team is available for any inquiries or support you may need. Every
-            conversation is handled with complete discretion, and we look forward to
-            hearing from you.
-          </p>
-          <div className="mt-8 space-y-2 text-sm">
-            <p>
-              <span className="text-muted">Phone: </span>
-              <a href={site.phoneHref} className="font-semibold text-brand">
+    <main id="main" className={`site pg-contact ${lato.variable}`}>
+      <PageHero
+        title="Contact Us"
+        image="https://lifestyleinterventions.com/wp-content/uploads/2024/11/lance-reis-tTLENsR8ICw-unsplash-scaled.jpg.webp"
+      />
+      <section className="ct">
+        <div className="ct-intro">
+          <div className="ct-sticky">
+            <h2 className="kicker">Let’s Start Talking</h2>
+            <h2 className="title-xl">Get in Touch We&apos;re Here for You</h2>
+            <p className="copy-lg">
+              Connect with us for any inquiries or support. We’re here to help and look forward to hearing from you.
+            </p>
+            <a className="ct-phone" href={site.phoneHref}>
+              <span className="ct-phone-ring">
+                <span>
+                  <PhoneIcon />
+                </span>
+              </span>
+              <span>
+                <b>Contact</b>
                 {site.phoneDisplay}
-              </a>
-            </p>
-            <p>
-              <span className="text-muted">Email: </span>
-              <a href={`mailto:${site.email}`} className="font-semibold text-brand">
-                {site.email}
-              </a>
-            </p>
+              </span>
+            </a>
           </div>
         </div>
-        <div>
-          <LeadForm variant="full" formName="Contact Us" />
+        <div className="ct-form">
+          <ContactForm />
         </div>
-      </div>
-    </Section>
+      </section>
+    </main>
   );
 }

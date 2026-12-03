@@ -1,0 +1,66 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Is a recovery mentor the same as a sponsor?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. A sponsor is a peer within a fellowship and is unpaid. A mentor is a paid, structured role."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do I need one if they have a therapist?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Possibly. They do different things. A therapist works in sessions; a mentor works in the gaps between them."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How long does support usually last?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "That varies with the situation. I would rather describe it correctly on a call than approximate it here."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can you arrange this after treatment elsewhere?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Mentoring often begins after a programme run by someone else."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Which one fits our situation?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "That depends on risk, structure and what is already in place. A first call is the fastest way to work it out."
+        }
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://lifestyleinterventions.com/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Recovery Mentor or Sober Companion",
+        "item": "https://lifestyleinterventions.com/recovery-mentor-vs-sober-companion/"
+      }
+    ]
+  }
+]

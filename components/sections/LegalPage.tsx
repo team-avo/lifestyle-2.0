@@ -1,21 +1,22 @@
-import { Section } from "@/components/primitives/Section";
-import { getPageByPath } from "@/lib/wp";
+import "@/styles/pages/legal.css";
 import { toSemanticHtml } from "@/lib/sanitize";
+import { getPageByPath } from "@/lib/wp";
 
-// Legal pages render the live WordPress text VERBATIM (pulled at build, hourly
-// revalidate), restyled with our typography. If WP cannot be reached the build
-// fails rather than publishing a paraphrase.
-export async function LegalPage({ title, path }: { title: string; path: string }) {
+/**
+ * Legal pages show the WordPress text word for word (pulled at build, refreshed
+ * hourly), so client edits carry over. If WordPress cannot be reached the build
+ * fails rather than publishing something else.
+ */
+export async function LegalPage({ title, path, className }: { title: string; path: string; className?: string }) {
   const page = await getPageByPath(path);
   if (!page) throw new Error(`Legal page not found in WordPress: ${path}`);
-  const html = toSemanticHtml(page.content, { dropH1: true });
 
   return (
-    <Section className="pt-20">
-      <div className="mx-auto max-w-3xl">
-        <h1 className="text-4xl text-ink sm:text-5xl">{title}</h1>
-        <div className="legal-prose mt-8" dangerouslySetInnerHTML={{ __html: html }} />
-      </div>
-    </Section>
+    <main id="main" className={["site pg-legal", className].filter(Boolean).join(" ")}>
+      <section className="lg-hero">
+        <h1>{title}</h1>
+      </section>
+      <div className="lg-text" dangerouslySetInnerHTML={{ __html: toSemanticHtml(page.content) }} />
+    </main>
   );
 }

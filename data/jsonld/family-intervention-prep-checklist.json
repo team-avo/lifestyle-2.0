@@ -1,0 +1,80 @@
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Is the checklist really free?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Enter your name and email and I'll send it right over. There's no cost for the checklist."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What's inside it?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Eight things to prepare before an intervention, why each one matters, and a one-page version you can keep beside you while you plan."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Will someone call me after I download it?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. I'll email the checklist and a couple of resources that families find useful. When you want to talk, you reach out."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do we need a professional to do an intervention?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Not always. Some families manage it themselves. Others want someone in the room who's done this before and isn't inside the family's history."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What if our family can't agree on whether it's time?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "That's one of the most common places families get stuck. You don't have to agree on how bad it is to agree that what you're doing now isn't working."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do you work with families outside Los Angeles?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "I'm based in Los Angeles and most of my work is across Greater LA and California. I also work with families nationally."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is my information kept private?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. I never share it, and the form is deliberately short."
+        }
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Lifestyle Interventions",
+    "url": "https://lifestyleinterventions.com/",
+    "founder": {
+      "@type": "Person",
+      "name": "Chris Howard"
+    },
+    "telephone": "+1-866-826-0985",
+    "email": "info@lifestyleinterventions.com",
+    "areaServed": {
+      "@type": "Country",
+      "name": "United States"
+    }
+  }
+]
