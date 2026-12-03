@@ -15,6 +15,18 @@ const nextConfig: NextConfig = {
       { source: "/los-angeles/family-support-services", destination: "/family-support-services/", permanent: true },
     ];
   },
+
+  // Keep Vercel preview addresses out of search results. The real domain never
+  // matches this host, so it stays indexable after cutover.
+  async headers() {
+    return [
+      {
+        source: "/:path*",
+        has: [{ type: "host", value: ".*\\.vercel\\.app" }],
+        headers: [{ key: "X-Robots-Tag", value: "noindex" }],
+      },
+    ];
+  },
 };
 
 export default nextConfig;
