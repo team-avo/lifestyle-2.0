@@ -198,6 +198,12 @@
     visibility: visible;
     opacity: 1;
   }
+  /* Set by Header.tsx once a page has been picked, so the menu closes even though the pointer is still over it. */
+  .sh-nav .has-sub.is-dismissed .sh-sub {
+    visibility: hidden;
+    opacity: 0;
+    transition: none;
+  }
   .sh-nav .sh-sub a {
     padding: 12px 14px;
     border-radius: 6px;

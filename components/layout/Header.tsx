@@ -17,6 +17,9 @@ export function Header() {
   const pathname = usePathname();
   const [menuOpen, setMenuOpen] = useState(false);
   const [subOpen, setSubOpen] = useState(false);
+  // Desktop dropdown opens on hover and focus. After a page is picked the pointer is usually still over it and
+  // the clicked link keeps focus, so it is held shut until the pointer leaves and comes back, or it is focused again.
+  const [subDismissed, setSubDismissed] = useState(false);
 
   const current = (href: string) => (pathname === href || pathname === href.replace(/\/$/, "") ? "page" : undefined);
 
@@ -24,6 +27,7 @@ export function Header() {
   useEffect(() => {
     setMenuOpen(false);
     setSubOpen(false);
+    setSubDismissed(true);
   }, [pathname]);
 
   useEffect(() => {
@@ -65,8 +69,21 @@ export function Header() {
             <ul>
               {nav.map((item) =>
                 item.children ? (
-                  <li key={item.label} className={subOpen ? "has-sub is-open" : "has-sub"}>
-                    <button type="button" aria-expanded={subOpen} onClick={() => setSubOpen((v) => !v)}>
+                  <li
+                    key={item.label}
+                    className={["has-sub", subOpen && "is-open", subDismissed && "is-dismissed"].filter(Boolean).join(" ")}
+                    onMouseEnter={() => setSubDismissed(false)}
+                    onMouseLeave={() => setSubDismissed(false)}
+                  >
+                    <button
+                      type="button"
+                      aria-expanded={subOpen}
+                      onClick={() => {
+                        setSubOpen((v) => !v);
+                        setSubDismissed(false);
+                      }}
+                      onFocus={() => setSubDismissed(false)}
+                    >
                       {item.label}
                       <span className="sh-caret">
                         <AngleDownIcon />
@@ -75,7 +92,14 @@ export function Header() {
                     <ul className="sh-sub">
                       {item.children.map((child) => (
                         <li key={child.href}>
-                          <Link href={child.href} aria-current={current(child.href)}>
+                          <Link
+                            href={child.href}
+                            aria-current={current(child.href)}
+                            onClick={(e) => {
+                              setSubDismissed(true);
+                              e.currentTarget.blur();
+                            }}
+                          >
                             {child.label}
                           </Link>
                         </li>
