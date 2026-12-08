@@ -1,0 +1,81 @@
+/*
+  Banner for the free guides and self-assessments: centered text on solid navy.
+  Each page has its own class names, so this lists them all in one place.
+*/
+main .dna-hero,
+main .dfg .hero,
+main .ltc-wrap .hero,
+main .lm1-page .lm-hero,
+main .aycm .hero {
+  min-height: 0;
+  background: var(--ui-navy);
+}
+main .lm1-page .lm-hero {
+  padding: 88px 24px;
+}
+main .aycm .hero {
+  padding: 88px 0;
+}
+
+main .dna-hero .dna-h1,
+main .dfg .hero-title,
+main .ltc-wrap .hero-title,
+main .lm1-page .lm-hero h1,
+main .aycm .hero h1 {
+  color: #fff;
+  font-family: var(--ui-serif);
+  font-size: clamp(34px, 3.9vw, 54px);
+  font-weight: 600;
+  line-height: 1.16;
+  letter-spacing: -0.015em;
+  text-wrap: balance;
+}
+main .dna-hero .dna-hsub,
+main .dfg .hero-sub,
+main .ltc-wrap .hero-sub,
+main .lm1-page .lm-hero .sub,
+main .aycm .hero .sub {
+  color: var(--ui-on-navy);
+  font-family: var(--ui-serif);
+}
+main .dna-hero .dna-eb,
+main .dfg .hero .hero-eb,
+main .ltc-wrap .hero .hero-eb,
+main .lm1-page .lm-hero .lm-eyebrow,
+main .aycm .hero .eyebrow {
+  color: #b7c7bc;
+}
+
+main .dna-hero .dna-btn,
+main .dfg .hero .hero-cta,
+main .ltc-wrap .hero .hero-cta,
+main .lm1-page .lm-hero .lm-hero-btn,
+main .aycm .hero .btn {
+  padding: 16px 28px;
+  background: var(--ui-lime);
+  color: var(--ui-navy);
+  font-family: var(--ui-sans);
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: 0;
+  text-decoration: none;
+  text-transform: none;
+}
+main .dna-hero .dna-btn:hover,
+main .dfg .hero .hero-cta:hover,
+main .ltc-wrap .hero .hero-cta:hover,
+main .lm1-page .lm-hero .lm-hero-btn:hover,
+main .aycm .hero .btn:hover {
+  background: #fff;
+  color: var(--ui-navy);
+  transform: none;
+}
+
+@media (max-width: 767px) {
+  main .lm1-page .lm-hero,
+  main .aycm .hero {
+    padding-top: 56px;
+    padding-bottom: 56px;
+  }
+}

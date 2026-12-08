@@ -1,4 +1,6 @@
 import "@/styles/pages/about.css";
+import { PillButton } from "@/components/primitives/PillButton";
+import { PageHero } from "@/components/sections/PageHero";
 import { RevealOnScroll } from "@/components/RevealOnScroll";
 import { FeaturedIn } from "@/components/sections/FeaturedIn";
 import { seo } from "@/lib/seo";
@@ -9,19 +11,21 @@ export default function AboutPage() {
   return (
     <main id="main" className="site pg-about">
       <RevealOnScroll selector=".pg-about [data-rp-card], .pg-about [data-cmp]" />
+      <PageHero
+        title="About Lifestyle Interventions"
+        image="https://lifestyleinterventions.com/wp-content/uploads/2026/06/3455.jpg.webp"
+      >
+        <p className="ph-lede">
+          Helping families navigating substance abuse crises, mental health emergencies, and behavioral health challenges
+          find a path forward.
+        </p>
+        <div className="ph-actions">
+          <PillButton href="tel:8668260985" tone="lime" size="lg">
+            Contact Us Today
+          </PillButton>
+        </div>
+      </PageHero>
       <div className="about-wrap">
-        <section className="hero">
-          <div className="hero-inner">
-            <h1>About Lifestyle Interventions</h1>
-            <p className="sub">
-              Helping families navigating substance abuse crises, mental health emergencies, and behavioral health
-              challenges find a path forward.
-            </p>
-            <div className="hero-cta">
-              <a className="h-primary" href="tel:8668260985">Contact Us Today →</a>
-            </div>
-          </div>
-        </section>
         <FeaturedIn variant="roomy" />
         <section className="benefit">
           <div className="b-img">

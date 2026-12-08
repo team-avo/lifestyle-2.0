@@ -2,7 +2,7 @@ import "@/styles/components/featured-in.css";
 import { featuredIn } from "@/data/shared";
 
 /** Press logo strip. The list is rendered twice so the CSS loop has no seam. */
-export function FeaturedIn({ variant }: { variant?: "roomy" | "compact" }) {
+export function FeaturedIn({ variant }: { variant?: "roomy" | "compact" | "inline" }) {
   return (
     <section className={variant ? `fi fi-${variant}` : "fi"}>
       <h6 className="fi-eyebrow">As featured in</h6>

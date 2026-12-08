@@ -46,18 +46,15 @@ export default function AdvisoryPage() {
   return (
     <main id="main" className={`site pg-advisory ${lato.variable}`}>
       <PageHero
-        className="ad-hero"
+        title="Lifestyle Interventions Advisory"
         image={`${U}/businessman-showing-changes-report-scaled.jpg.webp`}
-        title={
-          <>
-            Lifestyle Interventions <br />
-            Advisory
-          </>
-        }
+        focus="68% 50%"
       >
-        <PillButton href="/contact-us/" size="lg">
-          Contact Us Today
-        </PillButton>
+        <div className="ph-actions">
+          <PillButton href="/contact-us/" tone="lime" size="lg">
+            Contact Us Today
+          </PillButton>
+        </div>
       </PageHero>
 
       <section className="ad-services">

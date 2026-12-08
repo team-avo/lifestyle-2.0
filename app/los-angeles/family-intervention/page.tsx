@@ -18,7 +18,6 @@ export default function LosAngelesFamilyInterventionPage() {
         </div>
         <div className="page-content">
           <div className="li-lp">
-            <Gap />
             <section
               className="hero"
               style={{ background: "#1F3742", color: "#FBFAF7", padding: "64px 20px 32px", textAlign: "center", position: "relative", overflow: "hidden" }}

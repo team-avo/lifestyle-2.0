@@ -620,20 +620,11 @@ main.pg-free-treatment-center-guide .page-header {
 }
 :where(.pg-free-treatment-center-guide) .ltc-wrap .hero {
   position: relative;
-  background: url('https://lifestyleinterventions.com/wp-content/uploads/2026/02/kelly-sikkema-f_aHTIof44U-unsplash-scaled-1.jpg.webp') no-repeat center/cover;
   min-height: 520px;
   display: flex;
   align-items: center;
   justify-content: center;
   overflow: hidden;
-}
-:where(.pg-free-treatment-center-guide) .ltc-wrap .hero::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(rgb(49,67,77) 50%, rgb(121,143,128) 100%);
-  opacity: .92;
-  z-index: 1;
 }
 :where(.pg-free-treatment-center-guide) .ltc-wrap .hero-inner {
   position: relative;

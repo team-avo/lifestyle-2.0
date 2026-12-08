@@ -25,19 +25,7 @@ main.pg-family-intervention-prep-checklist .entry-title {
   justify-content: center;
   text-align: center;
   padding: 110px 24px 130px;
-  background-image: url('https://lifestyleinterventions.com/wp-content/uploads/2026/02/kelly-sikkema-f_aHTIof44U-unsplash-scaled-1.jpg.webp');
-  background-size: cover;
-  background-position: 50% 50%;
   color: #fff;
-}
-:where(.pg-family-intervention-prep-checklist) .lm1-page .lm-hero::before {
-  content: '';
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(rgb(49,67,77) 50%,rgb(121,143,128) 100%);
-  opacity: 0.92;
-  z-index: 0;
-  pointer-events: none;
 }
 :where(.pg-family-intervention-prep-checklist) .lm1-page .lm-hero>* {
   position: relative;
@@ -528,6 +516,11 @@ main.pg-family-intervention-prep-checklist .entry-title {
   :where(.pg-family-intervention-prep-checklist) #lm-about .about-wrap {
     grid-template-columns: 1fr;
     gap: 30px;
+  }
+  :where(.pg-family-intervention-prep-checklist) #lm-about .about-copy,
+  :where(.pg-family-intervention-prep-checklist) #lm-about .about-imgwrap {
+    grid-column: 1;
+    grid-row: auto;
   }
   :where(.pg-family-intervention-prep-checklist) #lm-about .about-img {
     min-height: 300px;

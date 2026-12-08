@@ -1,7 +1,4 @@
 /* Advisory page. Sizes and breakpoints (1024 / 767) taken from the live page. */
-.ad-hero {
-  background-position: 0 -496px;
-}
 .ad-services {
   display: flex;
   flex-direction: column;
@@ -96,9 +93,6 @@
 }
 
 @media (max-width: 1024px) {
-  .ad-hero {
-    background-position: 0 0;
-  }
   .ad-services {
     padding: 60px 0 90px;
   }

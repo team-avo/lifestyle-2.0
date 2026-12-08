@@ -1,4 +1,5 @@
 import "@/styles/pages/free-treatment-center-guide.css";
+import "@/styles/components/guide-banner.css";
 import { JsonLd } from "@/components/JsonLd";
 import jsonLd from "@/data/jsonld/free-treatment-center-guide.json";
 import { GuideForm } from "@/components/sections/GuideForm";

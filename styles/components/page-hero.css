@@ -1,82 +1,150 @@
+/* Page banner: text on solid navy, photo beside it. */
 .ph {
-  position: relative;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  min-height: 55vh;
-  padding: 150px 0;
-  background: #31434d center / cover no-repeat;
-  text-align: center;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 46%;
+  min-height: 420px;
+  background: var(--ui-navy);
+  color: #fff;
 }
-.ph::before {
-  content: "";
+.ph-plain {
+  grid-template-columns: minmax(0, 1fr);
+  min-height: 300px;
+}
+.ph-text {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 64px clamp(32px, 5vw, 80px) 64px var(--ui-gutter);
+}
+.ph .ph-title {
+  margin: 0;
+  color: #fff;
+  font-family: var(--ui-serif);
+  font-size: clamp(34px, 3.9vw, 54px);
+  font-weight: 600;
+  line-height: 1.14;
+  letter-spacing: -0.015em;
+  text-wrap: balance;
+}
+.ph .ph-lede {
+  max-width: 34em;
+  margin: 22px 0 0;
+  color: var(--ui-on-navy);
+  font-family: var(--ui-sans);
+  font-size: 18px;
+  line-height: 1.65;
+}
+.ph-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 32px;
+}
+.ph-photo {
+  position: relative;
+  margin: 0;
+  overflow: hidden;
+  background: var(--ui-navy-deep);
+}
+.ph-photo img {
   position: absolute;
   inset: 0;
-  background: linear-gradient(180deg, #31434d 50%, #798f80 100%);
-  opacity: 0.9;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
 }
-.ph-inner {
-  position: relative;
-  width: calc(100% - 400px);
-  max-width: 880px;
+.ph-photo figcaption {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  padding: 18px 28px 16px 0;
+  background: var(--ui-navy);
+  color: var(--ui-on-navy);
+  font-family: var(--ui-sans);
+  font-size: 14px;
+  font-style: normal;
+  line-height: 1.5;
 }
-/* The site-wide phone rule for h1 uses !important, so these have to as well. */
-.ph h1 {
-  color: #e8fdc4;
-  font-family: var(--font-lora), sans-serif;
-  font-size: 65px !important;
-  font-weight: 600;
-  line-height: 82px !important;
-}
-.ph .pill {
-  margin-top: 30px;
-}
-.ph-post::before {
-  background: linear-gradient(180deg, #000 50%, #798f80 100%);
-}
-.ph-post .ph-inner {
-  width: calc(100% - 20px);
-  max-width: 1340px;
-}
-.ph-post h1 {
+.ph-photo figcaption b {
+  display: block;
   color: #fff;
-  font-family: var(--font-lora), serif;
-  font-size: 48px !important;
-  line-height: 1.2 !important;
+  font-size: 15px;
+  font-weight: 600;
 }
+
+.ph-home {
+  min-height: clamp(560px, 74vh, 740px);
+}
+.ph-home .ph-title {
+  font-size: clamp(40px, 4.5vw, 64px);
+  line-height: 1.1;
+}
+.ph-post .ph-title {
+  font-size: clamp(30px, 3.1vw, 44px);
+  line-height: 1.2;
+}
+
 @media (max-width: 1024px) {
   .ph {
-    padding: 60px 0;
+    grid-template-columns: minmax(0, 1fr) 42%;
+    min-height: 360px;
   }
-  .ph-inner {
-    width: calc(100% - 100px);
+  .ph-text {
+    padding-top: 48px;
+    padding-bottom: 48px;
   }
-  .ph h1 {
-    font-size: 55px !important;
-  }
-  .ph-post h1 {
-    font-size: 40px !important;
+  .ph .ph-lede {
+    font-size: 17px;
   }
 }
+
+/* The site-wide phone rule for h1 uses !important, so the sizes here have to as well. */
 @media (max-width: 767px) {
-  .ph {
-    padding: 50px 10px;
+  .ph,
+  .ph-home {
+    display: block;
+    min-height: 0;
   }
-  .ph-inner {
+  .ph-text {
+    padding: 40px 20px 36px;
+  }
+  .ph .ph-title {
+    font-size: 32px !important;
+    line-height: 1.18 !important;
+  }
+  .ph-home .ph-title {
+    font-size: clamp(34px, 9.4vw, 42px) !important;
+  }
+  .ph-post .ph-title {
+    font-size: 28px !important;
+  }
+  .ph .ph-lede {
+    margin-top: 16px;
+    font-size: 16px;
+    line-height: 1.6;
+  }
+  .ph-actions {
     width: 100%;
+    gap: 12px;
+    margin-top: 26px;
   }
-  .ph h1 {
-    font-size: 35px !important;
-    line-height: 40px !important;
+  .ph-actions .pill {
+    padding-right: 24px;
+    padding-left: 24px;
   }
-  .ph-post .ph-inner {
-    padding: 0 10px;
+  .ph-home .ph-actions .pill {
+    width: 100%;
+    padding-right: 12px;
+    padding-left: 12px;
   }
-  .ph-post h1 {
-    font-size: clamp(28px, 8vw, 48px) !important;
-    line-height: 1.2 !important;
+  .ph-photo {
+    aspect-ratio: 16 / 10;
   }
-  .ph .pill {
-    margin-top: 20px;
+  .ph-home .ph-photo {
+    aspect-ratio: 1 / 1;
+  }
+  .ph-photo figcaption {
+    padding-left: 20px;
   }
 }

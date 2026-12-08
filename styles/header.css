@@ -1,59 +1,71 @@
-/* Header. Sizes measured off the live site at 1440, 1100, 900 and 390px. */
+/* Header: logo, menu, phone number and consultation button on navy. */
 .sh {
   position: relative;
   z-index: 100;
-  background: #1f3742;
-  font-family: var(--font-open-sans), sans-serif;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  background: var(--ui-navy);
+  font-family: var(--ui-sans);
 }
 .sh-inner {
   display: flex;
   align-items: center;
-  justify-content: center;
-  width: calc(100% - 20px);
-  max-width: 1360px;
-  margin: 0 auto;
-  padding: 10px 0;
+  min-height: 88px;
+  padding: 0 var(--ui-gutter);
 }
 .sh-logo {
-  flex: 0 0 15%;
-  padding: 10px 20px 10px 10px;
-  text-align: center;
+  flex: none;
+  /* The logo file has transparent space on its left edge. */
+  margin-left: -7px;
   line-height: 0;
 }
 .sh-logo img {
-  display: inline-block;
-  width: 85%;
-  max-width: 85%;
-  border-right: 1px solid #9baea0;
-}
-.sh-menu {
-  flex: 0 0 55%;
-  padding: 10px;
+  width: 148px;
+  height: auto;
 }
 .sh-cta {
-  flex: 0 0 30%;
-  padding: 10px;
-  text-align: right;
-}
-.sh-cta a {
-  display: inline-flex;
+  display: flex;
+  flex: none;
   align-items: center;
-  justify-content: center;
-  gap: 10px;
-  padding: 15px;
+  gap: 24px;
+  margin-left: auto;
+}
+.sh-phone,
+.sh-phone:hover {
+  display: none;
+  align-items: center;
+  gap: 9px;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.sh-phone svg {
+  width: 14px;
+  height: 14px;
+  color: var(--ui-sage);
+}
+.sh-phone:hover span {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.sh-consult {
+  padding: 13px 22px;
+  border: 1px solid rgba(255, 255, 255, 0.45);
   border-radius: 50px;
-  background: #9baea0;
   color: #fff;
   font-size: 14px;
-  font-weight: 700;
-  line-height: 1;
+  font-weight: 600;
+  line-height: 1.2;
   text-align: center;
   text-decoration: none;
+  transition: background-color 0.2s, border-color 0.2s, color 0.2s;
 }
-.sh-cta svg {
-  flex: none;
-  width: 14px;
-  height: auto;
+.sh-consult:hover {
+  border-color: #fff;
+  background: #fff;
+  color: var(--ui-navy);
 }
 
 /* Links, shared by all three menus */
@@ -73,18 +85,26 @@
   background: none;
   color: #fff;
   font-family: inherit;
-  font-size: 14px;
-  font-weight: 700;
-  line-height: 1;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.2;
   text-align: left;
   text-decoration: none;
   white-space: normal;
 }
-.sh-nav a:hover,
 .sh-nav .has-sub > button:hover,
 .sh-nav .has-sub > button:focus {
   background: none;
   color: #fff;
+}
+.sh-nav a:focus-visible,
+.sh-nav .has-sub > button:focus-visible,
+.sh-toggle:focus-visible,
+.sh-panel-close:focus-visible,
+.sh-phone:focus-visible,
+.sh-consult:focus-visible {
+  outline: 2px solid var(--ui-lime);
+  outline-offset: 2px;
 }
 .sh-caret svg {
   display: block;
@@ -109,47 +129,125 @@
 
 /* Desktop: horizontal menu, dropdown on hover or keyboard focus */
 @media (min-width: 1025px) {
+  .sh-menu {
+    margin: 0 24px 0 clamp(16px, 2.4vw, 36px);
+  }
   .sh-nav > ul {
     display: flex;
-    flex-wrap: wrap;
+  }
+  .sh-nav > ul > li > a,
+  .sh-nav .has-sub > button {
+    position: relative;
+    padding: 14px clamp(8px, 0.95vw, 14px);
+    white-space: nowrap;
+  }
+  /* Underline for the page you are on and the one you point at. */
+  .sh-nav > ul > li > a::after,
+  .sh-nav .has-sub > button::after {
+    content: "";
+    position: absolute;
+    right: clamp(8px, 0.95vw, 14px);
+    bottom: 6px;
+    left: clamp(8px, 0.95vw, 14px);
+    height: 2px;
+    background: var(--ui-sage);
+    opacity: 0;
+    transition: opacity 0.2s;
+  }
+  .sh-nav > ul > li > a:hover::after,
+  .sh-nav .has-sub:hover > button::after {
+    opacity: 1;
+  }
+  .sh-nav > ul > li > a[aria-current]::after {
+    background: var(--ui-lime);
+    opacity: 1;
   }
   .sh-nav .has-sub {
     position: relative;
   }
-  .sh-nav .has-sub > button {
-    padding-right: 14px;
-  }
   .sh-caret {
-    margin-left: 10px;
+    margin-left: 8px;
   }
   .sh-sub {
     position: absolute;
-    top: 100%;
+    top: calc(100% + 6px);
     left: 0;
     z-index: 9999;
-    width: 250px;
+    width: 240px;
     visibility: hidden;
     opacity: 0;
-    background: #9baea0;
-    box-shadow: 0 4px 10px -2px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    background: #fff;
+    box-shadow: 0 18px 44px rgba(16, 32, 39, 0.24);
+    transition: opacity 0.15s, visibility 0.15s;
+  }
+  .sh-nav .sh-sub {
+    padding: 8px;
+  }
+  /* Keeps the menu open while the pointer crosses the gap. */
+  .sh-sub::before {
+    content: "";
+    position: absolute;
+    top: -8px;
+    right: 0;
+    left: 0;
+    height: 8px;
   }
   .has-sub:hover .sh-sub,
   .has-sub:focus-within .sh-sub {
     visibility: visible;
     opacity: 1;
   }
-  .sh-sub li:not(:last-child) {
-    border-bottom: 1px solid #fff;
+  .sh-nav .sh-sub a {
+    padding: 12px 14px;
+    border-radius: 6px;
+    color: var(--ui-navy);
+  }
+  .sh-nav .sh-sub a:hover,
+  .sh-nav .sh-sub a[aria-current] {
+    background: var(--ui-tint);
+    color: var(--ui-navy);
+  }
+}
+/* Small laptops: everything a size down so the row still fits. */
+@media (min-width: 1025px) and (max-width: 1180px) {
+  .sh-logo img {
+    width: 128px;
+  }
+  .sh-menu {
+    margin: 0 16px 0 14px;
+  }
+  .sh-nav > ul > li > a,
+  .sh-nav .has-sub > button {
+    font-size: 14px;
+  }
+  .sh-consult {
+    padding: 12px 16px;
+    font-size: 13px;
+  }
+}
+@media (min-width: 1280px) {
+  .sh-phone,
+  .sh-phone:hover {
+    display: inline-flex;
   }
 }
 
 /* Tablet and phone: menu behind a button */
 @media (max-width: 1024px) {
+  .sh-inner {
+    min-height: 80px;
+  }
+  .sh-menu {
+    order: 3;
+    margin-left: 12px;
+  }
   .sh-toggle {
     display: block;
-    width: auto;
-    margin-left: auto;
-    padding: 7.7px;
+    width: 44px;
+    height: 44px;
+    margin-right: -11px;
+    padding: 11px;
     font-size: 22px;
     line-height: 1;
   }
@@ -157,86 +255,88 @@
     display: none;
     height: 22px;
   }
+  .sh-nav a:hover {
+    color: var(--ui-lime);
+  }
+  .sh-nav a[aria-current] {
+    color: var(--ui-lime);
+  }
   .sh-caret {
     margin-left: auto;
     padding: 10px;
-    border: 1px solid transparent;
     transition: transform 0.2s;
   }
   .sh-nav .has-sub > button {
-    padding: 5px 4px 5px 15px;
+    padding-top: 6px;
+    padding-bottom: 6px;
   }
   .has-sub.is-open .sh-caret {
     transform: rotate(180deg);
+  }
+  .sh-nav > ul > li:not(:last-child) {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
   }
   .sh-sub {
     display: none;
   }
   .has-sub.is-open .sh-sub {
     display: block;
+    padding-bottom: 10px;
   }
   .sh-nav .sh-sub a {
-    padding-left: 35px;
+    padding: 11px 15px 11px 32px;
+    color: var(--ui-on-navy);
+    font-weight: 400;
   }
 }
 
 @media (min-width: 768px) and (max-width: 1024px) {
-  .sh-logo {
-    flex-basis: 25%;
-  }
-  .sh-logo img {
-    width: 95%;
-    max-width: 95%;
-  }
-  .sh-menu {
-    flex-basis: 30%;
-  }
-  .sh-cta {
-    flex-basis: 45%;
-  }
   .sh-icon-menu:not(.is-open),
   .sh-icon-close.is-open {
-    display: block;
+    display: block !important;
   }
   .sh-nav {
     display: none;
     position: absolute;
-    top: calc(100% - 4px);
-    left: 0;
+    top: 100%;
     right: 0;
+    left: 0;
     z-index: 9999;
-    background: #9baea0;
+    padding: 8px calc(var(--ui-gutter) - 15px) 16px;
+    background: var(--ui-navy-deep);
+    box-shadow: 0 18px 44px rgba(16, 32, 39, 0.24);
   }
   .sh-nav.is-open {
     display: block;
-  }
-  .sh-nav > ul > li:not(:last-child),
-  .sh-sub li:not(:last-child) {
-    border-bottom: 1px solid #fff;
-  }
-  .has-sub.is-open .sh-caret {
-    border-color: #fff;
   }
 }
 
 @media (max-width: 767px) {
   .sh-inner {
-    align-items: flex-start;
-  }
-  .sh-logo {
-    flex-basis: 70%;
-    text-align: left;
+    min-height: 72px;
   }
   .sh-logo img {
-    width: 50%;
-    max-width: 50%;
-    border: 0;
+    width: 128px;
   }
-  .sh-menu {
-    flex-basis: 30%;
-  }
-  .sh-cta {
+  .sh-consult {
     display: none;
+  }
+  .sh-phone,
+  .sh-phone:hover {
+    display: flex;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 50%;
+  }
+  .sh-phone span {
+    display: none;
+  }
+  .sh-phone svg {
+    width: 16px;
+    height: 16px;
+    color: #fff;
   }
   .sh-icon-menu {
     display: block !important;
@@ -246,7 +346,7 @@
     position: fixed;
     inset: 0;
     z-index: 9998;
-    background: rgba(0, 0, 0, 0.6);
+    background: rgba(12, 24, 30, 0.6);
   }
   .sh-nav {
     position: fixed;
@@ -256,36 +356,39 @@
     z-index: 9999;
     width: 300px;
     max-width: 100%;
-    padding: 30px;
+    padding: 64px 15px 30px;
     overflow-y: auto;
     visibility: hidden;
-    background: #9baea0;
+    background: var(--ui-navy-deep);
     transform: translateX(100%);
-    transition: transform 0.5s, visibility 0s 0.5s;
+    transition: transform 0.35s ease, visibility 0s 0.35s;
   }
   .sh-nav.is-open {
     visibility: visible;
     transform: none;
-    transition: transform 0.5s;
+    transition: transform 0.35s ease;
   }
   .sh-panel-close {
     display: block;
     position: absolute;
-    top: 5px;
-    right: 5px;
-    width: auto;
-    padding: 0;
+    top: 14px;
+    right: 14px;
+    width: 44px;
+    height: 44px;
+    padding: 11px;
     line-height: 0;
   }
   .sh-panel-close svg {
-    width: 23px;
-    height: 23px;
+    width: 22px;
+    height: 22px;
   }
 }
 
 @media (prefers-reduced-motion: reduce) {
   .sh-nav,
-  .sh-caret {
+  .sh-sub,
+  .sh-caret,
+  .sh-consult {
     transition: none !important;
   }
 }

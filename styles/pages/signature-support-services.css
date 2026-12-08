@@ -594,67 +594,17 @@
     max-height: none;
   }
 }
-:where(.pg-signature-support-services) .sss-wrap .hero {
-  position: relative;
-  background: url('https://lifestyleinterventions.com/wp-content/uploads/2026/02/kelly-sikkema-f_aHTIof44U-unsplash-scaled-1.jpg.webp') no-repeat center/cover;
-  min-height: 460px;
-  display: flex;
+
+/* Introduction under the banner. Stacks on phones, which the live page does not do. */
+.sss-intro {
+  display: grid;
+  grid-template-columns: 1fr 1.3fr;
+  gap: 80px;
   align-items: center;
-  justify-content: center;
-  overflow: hidden;
 }
-:where(.pg-signature-support-services) .sss-wrap .hero::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(rgb(49,67,77) 50%, rgb(121,143,128) 100%);
-  opacity: .9;
-  z-index: 1;
-}
-:where(.pg-signature-support-services) .sss-wrap .hero-inner {
-  position: relative;
-  z-index: 2;
-  text-align: center;
-  padding: 60px 32px;
-  max-width: 900px;
-}
-:where(.pg-signature-support-services) .sss-wrap .hero-title {
-  font-family: var(--font-lora),serif;
-  font-size: 65px;
-  line-height: 1.15;
-  font-weight: 600;
-  color: #e8fdc4;
-  margin: 0 0 32px;
-  letter-spacing: -.5px;
-}
-:where(.pg-signature-support-services) .sss-wrap .hero-cta {
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-  background: #1F3742;
-  color: #fff;
-  padding: 15px 25px;
-  border-radius: 50px;
-  font-size: 15px;
-  font-weight: 600;
-  text-decoration: none;
-  transition: background .2s,transform .2s;
-  font-family: var(--font-open-sans),sans-serif;
-}
-:where(.pg-signature-support-services) .sss-wrap .hero-cta:hover {
-  background: #1a2530;
-  transform: translateY(-1px);
-  color: #fff;
-}
-@media (max-width:900px) {
-  :where(.pg-signature-support-services) .sss-wrap .hero-title {
-    font-size: 36px;
-    line-height: 1.2;
-  }
-  :where(.pg-signature-support-services) .sss-wrap .hero {
-    min-height: 340px;
-  }
-  :where(.pg-signature-support-services) .sss-wrap .hero-inner {
-    padding: 48px 20px;
+@media (max-width: 900px) {
+  .sss-intro {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
   }
 }

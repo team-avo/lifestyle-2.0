@@ -1,4 +1,4 @@
-// Inline icons used on the live site. Solid glyphs are Font Awesome Free (CC BY 4.0).
+// Inline icons. Solid glyphs are Font Awesome Free (CC BY 4.0).
 type IconProps = { className?: string };
 
 function Glyph({ w = 512, d, className }: IconProps & { w?: number; d: string }) {
@@ -9,28 +9,26 @@ function Glyph({ w = 512, d, className }: IconProps & { w?: number; d: string })
   );
 }
 
-/** Thin dashed arrow used inside the pill buttons. */
+/** Arrow used inside the pill buttons and text links. */
 export function ArrowIcon({ className }: IconProps) {
   return (
-    <svg className={className} width="19" height="14" viewBox="0 0 19 14" fill="none" aria-hidden="true">
-      <path
-        d="M0.499756 6.99634H3.31078M18.4903 6.99634L11.7438 0.499756M18.4903 6.99634L11.7438 13.4929M18.4903 6.99634H6.68401"
-        stroke="currentColor"
-        strokeWidth="0.999475"
-        strokeLinecap="round"
-        strokeLinejoin="round"
-      />
+    <svg className={className} width="18" height="14" viewBox="0 0 18 14" fill="none" aria-hidden="true">
+      <path d="M1 7h15.5M11 1.5 16.5 7 11 12.5" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
     </svg>
   );
 }
 
-export const MenuIcon = (p: IconProps) => (
-  <Glyph {...p} w={448} d="M448 64c0-17.7-14.3-32-32-32L32 32C14.3 32 0 46.3 0 64S14.3 96 32 96l384 0c17.7 0 32-14.3 32-32zm0 256c0-17.7-14.3-32-32-32L32 288c-17.7 0-32 14.3-32 32s14.3 32 32 32l384 0c17.7 0 32-14.3 32-32zM0 192c0 17.7 14.3 32 32 32l384 0c17.7 0 32-14.3 32-32s-14.3-32-32-32L32 160c-17.7 0-32 14.3-32 32zM448 448c0-17.7-14.3-32-32-32L32 416c-17.7 0-32 14.3-32 32s14.3 32 32 32l384 0c17.7 0 32-14.3 32-32z" />
-);
+function LineIcon({ d, className }: IconProps & { d: string }) {
+  return (
+    <svg className={className} width="22" height="22" viewBox="0 0 22 22" fill="none" aria-hidden="true">
+      <path d={d} stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
+    </svg>
+  );
+}
 
-export const CloseIcon = (p: IconProps) => (
-  <Glyph {...p} d="M64 80c-8.8 0-16 7.2-16 16l0 320c0 8.8 7.2 16 16 16l384 0c8.8 0 16-7.2 16-16l0-320c0-8.8-7.2-16-16-16L64 80zM0 96C0 60.7 28.7 32 64 32l384 0c35.3 0 64 28.7 64 64l0 320c0 35.3-28.7 64-64 64L64 480c-35.3 0-64-28.7-64-64L0 96zm175 79c9.4-9.4 24.6-9.4 33.9 0l47 47 47-47c9.4-9.4 24.6-9.4 33.9 0s9.4 24.6 0 33.9l-47 47 47 47c9.4 9.4 9.4 24.6 0 33.9s-24.6 9.4-33.9 0l-47-47-47 47c-9.4 9.4-24.6 9.4-33.9 0s-9.4-24.6 0-33.9l47-47-47-47c-9.4-9.4-9.4-24.6 0-33.9z" />
-);
+export const MenuIcon = (p: IconProps) => <LineIcon {...p} d="M2 5h18M2 11h18M2 17h18" />;
+
+export const CloseIcon = (p: IconProps) => <LineIcon {...p} d="M4 4l14 14M18 4 4 18" />;
 
 export const AngleDownIcon = (p: IconProps) => (
   <Glyph {...p} w={448} d="M201.4 374.6c12.5 12.5 32.8 12.5 45.3 0l160-160c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L224 306.7 86.6 169.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3l160 160z" />

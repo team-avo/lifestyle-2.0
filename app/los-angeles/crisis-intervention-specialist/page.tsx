@@ -18,7 +18,6 @@ export default function LosAngelesCrisisInterventionSpecialistPage() {
           <h1 className="entry-title">Crisis Intervention Specialist Los Angeles | Call 866-826-0985</h1>
         </div>
         <div className="page-content">
-          <Gap />
           <div className="li-la-cis">
             <section className="hero">
               <div className="container">

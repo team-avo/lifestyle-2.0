@@ -5,18 +5,20 @@ import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { nav } from "@/data/nav";
 import { site } from "@/data/site";
-import { AngleDownIcon, ArrowIcon, CloseIcon, MenuIcon } from "@/components/primitives/icons";
+import { AngleDownIcon, CloseIcon, MenuIcon, PhoneIcon } from "@/components/primitives/icons";
 
 /**
- * Three layouts, same as the live site:
- *   >= 1025px  horizontal menu with a hover dropdown
+ * Three layouts:
+ *   >= 1025px  horizontal menu with a hover dropdown (phone number from 1280px)
  *   768-1024   menu button that drops a full-width list
- *   < 768      menu button that slides in a panel from the right
+ *   < 768      call button, and a menu button that slides in a panel from the right
  */
 export function Header() {
   const pathname = usePathname();
   const [menuOpen, setMenuOpen] = useState(false);
   const [subOpen, setSubOpen] = useState(false);
+
+  const current = (href: string) => (pathname === href || pathname === href.replace(/\/$/, "") ? "page" : undefined);
 
   // Close everything after navigating.
   useEffect(() => {
@@ -73,14 +75,18 @@ export function Header() {
                     <ul className="sh-sub">
                       {item.children.map((child) => (
                         <li key={child.href}>
-                          <Link href={child.href}>{child.label}</Link>
+                          <Link href={child.href} aria-current={current(child.href)}>
+                            {child.label}
+                          </Link>
                         </li>
                       ))}
                     </ul>
                   </li>
                 ) : (
                   <li key={item.label}>
-                    <Link href={item.href}>{item.label}</Link>
+                    <Link href={item.href} aria-current={current(item.href)}>
+                      {item.label}
+                    </Link>
                   </li>
                 )
               )}
@@ -89,9 +95,12 @@ export function Header() {
         </div>
 
         <div className="sh-cta">
-          <Link href={site.primaryCta.href}>
-            <span>{site.primaryCta.label}</span>
-            <ArrowIcon />
+          <a className="sh-phone" href={site.phoneHref} aria-label={`Call ${site.phoneDisplay}`}>
+            <PhoneIcon />
+            <span>{site.phoneDisplay}</span>
+          </a>
+          <Link className="sh-consult" href={site.primaryCta.href}>
+            {site.primaryCta.label}
           </Link>
         </div>
       </div>

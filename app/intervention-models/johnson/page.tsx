@@ -1,4 +1,6 @@
 import "@/styles/pages/intervention-models-johnson.css";
+import { PillButton } from "@/components/primitives/PillButton";
+import { PageHero } from "@/components/sections/PageHero";
 import { JsonLd } from "@/components/JsonLd";
 import { ShortAnswer } from "@/components/sections/ShortAnswer";
 import { Gap } from "@/components/primitives/Gap";
@@ -11,43 +13,27 @@ export default function InterventionModelsJohnsonPage() {
   return (
     <main id="main" className="site pg-intervention-models-johnson">
       <JsonLd data={jsonLd} />
+      <PageHero
+        title="The Johnson Model of Intervention: How It Works"
+        image="https://lifestyleinterventions.com/wp-content/uploads/2026/10/close-up-family-therapy-session-scaled.jpg.webp"
+        focus="42% 50%"
+      >
+        <p className="ph-lede">
+          The Johnson Model is a direct intervention approach developed by Vernon Johnson in the 1960s. When
+          you picture an intervention, you are probably picturing the Johnson Model. The original, most
+          familiar approach, explained honestly by Lifestyle Interventions in Los Angeles.
+        </p>
+        <div className="ph-actions">
+          <PillButton href="/contact-us/" tone="lime" size="lg">
+            Request a Confidential Consultation
+          </PillButton>
+        </div>
+      </PageHero>
       <div className="site-main" id="content">
         <div className="page-header">
           <h1 className="entry-title">The Johnson Model of Intervention: How It Works</h1>
         </div>
         <div className="page-content">
-          <section
-            className="lm-hero"
-            style={{ background: "linear-gradient(135deg, rgba(31,55,66,0.92) 0%, rgba(10,113,135,0.85) 100%), url('https://lifestyleinterventions.com/wp-content/uploads/2026/06/long-shot-patient-psychologist-scaled.jpg.webp')", backgroundSize: "cover", backgroundPosition: "center", color: "#fff", padding: "96px 24px 110px 24px", textAlign: "center", borderRadius: "0 0 32px 32px", margin: "0", position: "relative", overflow: "hidden" }}
-          >
-            <div style={{ maxWidth: "820px", margin: "0 auto", position: "relative", zIndex: "2" }}>
-              <p
-                style={{ fontFamily: "var(--font-open-sans),sans-serif", fontSize: "13px", fontWeight: "600", color: "rgba(232,239,233,0.85)", letterSpacing: "3px", textTransform: "uppercase", margin: "0 0 28px 0" }}
-              >
-                Intervention Models
-              </p>
-              <h1
-                style={{ fontFamily: "var(--font-lora),Georgia,serif", fontSize: "50px", fontWeight: "600", lineHeight: "1.18", color: "rgb(232,239,233)", margin: "0 0 28px 0", textAlign: "center" }}
-              >
-                The Johnson Model of Intervention: How It Works
-              </h1>
-              <p
-                style={{ fontFamily: "var(--font-lora),Georgia,serif", fontSize: "20px", lineHeight: "1.55", color: "rgba(255,255,255,0.92)", margin: "0 0 38px 0", fontStyle: "italic" }}
-              >
-                The Johnson Model is a direct intervention approach developed by Vernon Johnson in the 1960s. When
-                you picture an intervention, you are probably picturing the Johnson Model. The original, most
-                familiar approach, explained honestly by Lifestyle Interventions in Los Angeles.
-              </p>
-              <p>
-                <a
-                  href="/contact-us/"
-                  style={{ display: "inline-block", background: "rgba(232,239,233,0.92)", color: "rgb(31,55,66)", padding: "18px 38px", fontFamily: "var(--font-open-sans),sans-serif", fontSize: "14px", fontWeight: "700", letterSpacing: "2px", textTransform: "uppercase", borderRadius: "999px", textDecoration: "none", transition: "all .2s" }}
-                >
-                  Request a Confidential Consultation {"\u00a0"}↓
-                </a>
-              </p>
-            </div>
-          </section>
           <ShortAnswer
             lead="The Johnson Model is a direct intervention approach, developed by Vernon Johnson in the 1960s, in which a family prepares as a group and presents its concerns to a loved one in a structured meeting."
             purpose="To deliver a clear, prepared expression of concern that encourages a loved one to accept help."

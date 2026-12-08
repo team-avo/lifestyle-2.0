@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Inter, Lora, Open_Sans } from "next/font/google";
+import "@/styles/tokens.css";
 import "@/styles/base.css";
 import "@/styles/header.css";
 import "@/styles/footer.css";

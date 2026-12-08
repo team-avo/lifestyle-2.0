@@ -1,4 +1,6 @@
 import "@/styles/pages/intervention-models.css";
+import { PillButton } from "@/components/primitives/PillButton";
+import { PageHero } from "@/components/sections/PageHero";
 import { JsonLd } from "@/components/JsonLd";
 import { Gap } from "@/components/primitives/Gap";
 import jsonLd from "@/data/jsonld/intervention-models.json";
@@ -10,43 +12,27 @@ export default function InterventionModelsPage() {
   return (
     <main id="main" className="site pg-intervention-models">
       <JsonLd data={jsonLd} />
+      <PageHero
+        title="Intervention Models: A Guide to How Family Interventions Work"
+        image="https://lifestyleinterventions.com/wp-content/uploads/2026/06/long-shot-patient-psychologist-scaled.jpg.webp"
+        focus="50% 50%"
+      >
+        <p className="ph-lede">
+          If you are thinking about an intervention for someone you love, you have probably realized there is
+          more than one way to do it. Lifestyle Interventions in Los Angeles explains the three main models
+          and how to decide which one fits your family.
+        </p>
+        <div className="ph-actions">
+          <PillButton href="/contact-us/" tone="lime" size="lg">
+            Request a Confidential Consultation
+          </PillButton>
+        </div>
+      </PageHero>
       <div className="site-main" id="content">
         <div className="page-header">
           <h1 className="entry-title">Intervention Models: A Guide to How Family Interventions Work</h1>
         </div>
         <div className="page-content">
-          <section
-            className="lm-hero"
-            style={{ background: "linear-gradient(135deg, rgba(31,55,66,0.92) 0%, rgba(10,113,135,0.85) 100%), url('https://lifestyleinterventions.com/wp-content/uploads/2026/06/long-shot-patient-psychologist-scaled.jpg.webp')", backgroundSize: "cover", backgroundPosition: "center", color: "#fff", padding: "96px 24px 110px 24px", textAlign: "center", borderRadius: "0 0 32px 32px", margin: "0", position: "relative", overflow: "hidden" }}
-          >
-            <div style={{ maxWidth: "880px", margin: "0 auto", position: "relative", zIndex: "2" }}>
-              <p
-                style={{ fontFamily: "var(--font-open-sans),sans-serif", fontSize: "13px", fontWeight: "600", color: "rgba(232,239,233,0.85)", letterSpacing: "3px", textTransform: "uppercase", margin: "0 0 28px 0" }}
-              >
-                Pillar Guide
-              </p>
-              <h1
-                style={{ fontFamily: "var(--font-lora),Georgia,serif", fontSize: "48px", fontWeight: "600", lineHeight: "1.18", color: "rgb(232,239,233)", margin: "0 0 28px 0", textAlign: "center" }}
-              >
-                Intervention Models: A Guide to How Family Interventions Work
-              </h1>
-              <p
-                style={{ fontFamily: "var(--font-lora),Georgia,serif", fontSize: "20px", lineHeight: "1.55", color: "rgba(255,255,255,0.92)", margin: "0 0 38px 0", fontStyle: "italic" }}
-              >
-                If you are thinking about an intervention for someone you love, you have probably realized there is
-                more than one way to do it. Lifestyle Interventions in Los Angeles explains the three main models
-                and how to decide which one fits your family.
-              </p>
-              <p>
-                <a
-                  href="/contact-us/"
-                  style={{ display: "inline-block", background: "rgba(232,239,233,0.92)", color: "rgb(31,55,66)", padding: "18px 38px", fontFamily: "var(--font-open-sans),sans-serif", fontSize: "14px", fontWeight: "700", letterSpacing: "2px", textTransform: "uppercase", borderRadius: "999px", textDecoration: "none" }}
-                >
-                  Request a Confidential Consultation {"\u00a0"}↓
-                </a>
-              </p>
-            </div>
-          </section>
           <section
             className="lm-valueprop"
             style={{ background: "#fff", padding: "84px 24px 76px 24px", textAlign: "center", margin: "0" }}

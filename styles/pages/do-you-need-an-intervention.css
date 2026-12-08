@@ -82,14 +82,7 @@
   min-height: 520px;
   display: flex;
   align-items: center;
-  background: url('https://lifestyleinterventions.com/wp-content/uploads/2026/02/kelly-sikkema-f_aHTIof44U-unsplash-scaled-1.jpg.webp') no-repeat center/cover;
   text-align: center;
-}
-:where(.pg-do-you-need-an-intervention) .dna-hero:before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(180deg,rgba(31,55,66,.82),rgba(31,55,66,.9));
 }
 :where(.pg-do-you-need-an-intervention) .dna-hero .dna-container {
   position: relative;

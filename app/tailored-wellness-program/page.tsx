@@ -1,4 +1,6 @@
 import "@/styles/pages/tailored-wellness-program.css";
+import { PillButton } from "@/components/primitives/PillButton";
+import { PageHero } from "@/components/sections/PageHero";
 import { JsonLd } from "@/components/JsonLd";
 import { Gap } from "@/components/primitives/Gap";
 import jsonLd from "@/data/jsonld/tailored-wellness-program.json";
@@ -10,18 +12,21 @@ export default function TailoredWellnessProgramPage() {
   return (
     <main id="main" className="site pg-tailored-wellness-program">
       <JsonLd data={jsonLd} />
+      <PageHero
+        title="Tailored Wellness Program"
+        image="https://lifestyleinterventions.com/wp-content/uploads/2026/10/person-sharing-feelings-emotions-therapy-session-scaled.jpg.webp"
+        focus="30% 50%"
+      >
+        <div className="ph-actions">
+          <PillButton href="/contact-us/" tone="lime" size="lg">
+            Contact Us Today
+          </PillButton>
+        </div>
+      </PageHero>
       <div className="sss-wrap">
-        <section className="hero">
-          <div className="hero-inner">
-            <h1 className="hero-title">Tailored Wellness Program</h1>
-            <p>
-              <a className="hero-cta" href="/contact-us/">Contact Us Today →</a>
-            </p>
-          </div>
-        </section>
         <section className="sec">
           <div className="container">
-            <div style={{ display: "grid", gridTemplateColumns: "1fr 1.3fr", gap: "80px", alignItems: "center" }}>
+            <div className="sss-intro">
               <div>
                 <p className="eb">Personalized Wellness</p>
                 <h2 className="t" style={{ fontSize: "52px" }}>What Is the Tailored Wellness Program</h2>

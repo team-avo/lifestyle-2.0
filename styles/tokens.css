@@ -1,0 +1,20 @@
+/*
+  Shared design values for the header, banners, buttons and homepage.
+  Prefixed so they never collide with the variables inner pages define themselves.
+*/
+:root {
+  --ui-navy: #1f3742;
+  --ui-navy-deep: #182c35;
+  --ui-ink: #22343c;
+  --ui-muted: #4d5f66;
+  --ui-sage: #9baea0;
+  --ui-sage-deep: #4b6756;
+  --ui-lime: #e8fdc4;
+  --ui-tint: #f1f5f2;
+  --ui-line: #d8e1db;
+  --ui-on-navy: #d2dde0;
+  --ui-serif: var(--font-lora), Georgia, serif;
+  --ui-sans: var(--font-open-sans), sans-serif;
+  /* Side padding that lines full-width sections up with a 1240px column. */
+  --ui-gutter: max(clamp(20px, 4vw, 48px), calc((100vw - 1240px) / 2));
+}

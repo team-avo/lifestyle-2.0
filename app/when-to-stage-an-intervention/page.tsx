@@ -1,4 +1,5 @@
 import "@/styles/pages/when-to-stage-an-intervention.css";
+import "@/styles/components/guide-banner.css";
 import { JsonLd } from "@/components/JsonLd";
 import { SignalQuiz } from "@/components/sections/SignalQuiz";
 import jsonLd from "@/data/jsonld/when-to-stage-an-intervention.json";

@@ -14,7 +14,7 @@ export default function ContactPage() {
     <main id="main" className={`site pg-contact ${lato.variable}`}>
       <PageHero
         title="Contact Us"
-        image="https://lifestyleinterventions.com/wp-content/uploads/2024/11/lance-reis-tTLENsR8ICw-unsplash-scaled.jpg.webp"
+        image="https://lifestyleinterventions.com/wp-content/uploads/2026/10/full-shot-young-girl-talking-therapist-scaled.jpg.webp"
       />
       <section className="ct">
         <div className="ct-intro">

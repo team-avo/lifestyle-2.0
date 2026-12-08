@@ -17,6 +17,12 @@
 .po-crumbs {
   margin-bottom: 20px;
 }
+.po-crumbs a {
+  color: var(--ui-sage-deep);
+}
+.po-crumbs a:hover {
+  color: var(--ui-navy);
+}
 .po-body {
   max-width: 100%;
   font-family: var(--font-lora), serif;

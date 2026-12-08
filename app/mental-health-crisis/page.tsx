@@ -1,4 +1,6 @@
 import "@/styles/pages/audience.css";
+import { PillButton } from "@/components/primitives/PillButton";
+import { PageHero } from "@/components/sections/PageHero";
 import { JsonLd } from "@/components/JsonLd";
 import jsonLd from "@/data/jsonld/mental-health-crisis.json";
 import { seo } from "@/lib/seo";
@@ -9,18 +11,17 @@ export default function MentalHealthCrisisPage() {
   return (
     <main id="main" className="site pg-audience">
       <JsonLd data={jsonLd} />
-      <section className="tw-banner">
-        <div
-          className="tw-bg"
-          style={{ backgroundImage: "url('https://lifestyleinterventions.com/wp-content/uploads/2026/10/medium-shot-people-sitting-scaled.jpg.webp')" }}
-        />
-        <div className="tw-banner-inner">
-          <div className="tw-banner-title">Mental Health Crisis Support for Families</div>
-          <a className="tw-banner-cta" href="/contact-us/">
-            Contact Us Today <span className="arr">→</span>
-          </a>
+      <PageHero
+        titleAs="p"
+        title="Mental Health Crisis Support for Families"
+        image="https://lifestyleinterventions.com/wp-content/uploads/2026/10/front-view-patient-psychologist-scaled.jpg.webp"
+      >
+        <div className="ph-actions">
+          <PillButton href="/contact-us/" tone="lime" size="lg">
+            Contact Us Today
+          </PillButton>
         </div>
-      </section>
+      </PageHero>
       <section className="tw-sec">
         <div className="tw-grid">
           <div className="tw-left">

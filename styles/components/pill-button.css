@@ -2,61 +2,85 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 10px;
+  gap: 12px;
+  border: 1px solid transparent;
   border-radius: 50px;
-  font-family: var(--font-open-sans), sans-serif;
-  font-weight: 700;
-  line-height: 1;
+  font-family: var(--ui-sans);
+  font-weight: 600;
+  line-height: 1.2;
   text-align: center;
   text-decoration: none;
-  transition: all 0.3s;
+  transition: background-color 0.2s, border-color 0.2s, color 0.2s;
 }
 .pill svg {
   flex: none;
-  width: 1em;
+  width: 1.05em;
   height: auto;
+  transition: transform 0.2s;
 }
-.pill-navy,
-.pill-navy:hover {
-  background: #1f3742;
-  color: #fff;
+.pill:hover svg {
+  transform: translateX(3px);
 }
-.pill-sage,
-.pill-sage:hover {
-  background: #9baea0;
-  color: #fff;
-}
-.pill-lime,
-.pill-lime:hover {
-  background: #e8fdc4;
-  color: #000;
-}
-.pill-sm {
-  padding: 12px 24px;
-  font-size: 14px;
+.pill:focus-visible {
+  outline: 3px solid var(--ui-sage);
+  outline-offset: 3px;
 }
 .pill-md {
-  padding: 15px 25px;
-  font-size: 14px;
+  padding: 13px 24px;
+  font-size: 15px;
 }
 .pill-lg {
-  padding: 15px 25px;
-  font-size: 18px;
+  padding: 16px 28px;
+  font-size: 16px;
 }
-.pill-xl {
-  padding: 15px 25px;
-  font-size: 22px;
+
+.pill-navy {
+  background: var(--ui-navy);
+  color: #fff;
 }
+.pill-navy:hover {
+  background: #2c4c5a;
+  color: #fff;
+}
+/* For navy backgrounds: lime is the main action, outline the second one. */
+.pill-lime {
+  background: var(--ui-lime);
+  color: var(--ui-navy);
+}
+.pill-lime:hover {
+  background: #fff;
+  color: var(--ui-navy);
+}
+.pill-outline {
+  border-color: rgba(255, 255, 255, 0.45);
+  color: #fff;
+}
+.pill-outline:hover {
+  border-color: #fff;
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+}
+/* Second action on light backgrounds. */
+.pill-line {
+  border-color: var(--ui-sage);
+  color: var(--ui-navy);
+}
+.pill-line:hover {
+  border-color: var(--ui-navy);
+  color: var(--ui-navy);
+}
+
+/* Keeps the long consultation label on one line on phones. */
 @media (max-width: 767px) {
-  .pill-md {
-    padding: 15px 13px;
-  }
   .pill-lg {
-    padding: 15px 20px;
-    font-size: 14px;
-  }
-  .pill-xl {
-    padding: 15px 13px;
+    gap: 9px;
+    padding: 17px 16px;
     font-size: 15px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .pill,
+  .pill svg {
+    transition: none;
   }
 }

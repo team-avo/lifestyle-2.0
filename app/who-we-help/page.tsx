@@ -1,4 +1,6 @@
 import "@/styles/pages/audience.css";
+import { PillButton } from "@/components/primitives/PillButton";
+import { PageHero } from "@/components/sections/PageHero";
 import { seo } from "@/lib/seo";
 
 export const metadata = seo("/who-we-help/");
@@ -6,18 +8,18 @@ export const metadata = seo("/who-we-help/");
 export default function WhoWeHelpPage() {
   return (
     <main id="main" className="site pg-audience">
-      <section className="tw-banner">
-        <div
-          className="tw-bg"
-          style={{ backgroundImage: "url('https://lifestyleinterventions.com/wp-content/uploads/2026/10/medium-shot-people-sitting-scaled.jpg.webp')" }}
-        />
-        <div className="tw-banner-inner">
-          <div className="tw-banner-title">Who I Help</div>
-          <a className="tw-banner-cta" href="/contact-us/">
-            Contact Us Today <span className="arr">→</span>
-          </a>
+      <PageHero
+        titleAs="p"
+        title="Who I Help"
+        image="https://lifestyleinterventions.com/wp-content/uploads/2026/06/young-family-psychologist-counseling-meeting-psychotherapy-session-scaled.jpg.webp"
+        focus="40% 50%"
+      >
+        <div className="ph-actions">
+          <PillButton href="/contact-us/" tone="lime" size="lg">
+            Contact Us Today
+          </PillButton>
         </div>
-      </section>
+      </PageHero>
       <section className="tw-sec">
         <div className="tw-grid">
           <div className="tw-left">

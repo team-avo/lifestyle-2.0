@@ -13,7 +13,6 @@ export default function CrisisInterventionsPage() {
     <main id="main" className="site pg-service-landing">
       <JsonLd data={jsonLd} />
       <div className="li-lp">
-        <Gap />
         <section
           className="hero"
           style={{ background: "#1F3742", color: "#FBFAF7", padding: "64px 20px 32px", textAlign: "center", position: "relative", overflow: "hidden" }}

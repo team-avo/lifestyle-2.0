@@ -130,3 +130,54 @@
     animation: none;
   }
 }
+
+/* Homepage: label and logos on one quiet line. */
+.fi-inline {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  padding: 22px 0 22px var(--ui-gutter);
+  border-bottom: 1px solid var(--ui-line);
+}
+.fi-inline .fi-eyebrow {
+  flex: none;
+  margin: 0;
+  color: var(--ui-muted);
+  font-family: var(--ui-sans);
+  font-size: 15px;
+  letter-spacing: 0;
+  text-transform: none;
+}
+.fi-inline .fi-marquee {
+  flex: 1;
+  min-width: 0;
+}
+.fi-inline .fi-item {
+  width: 150px;
+  height: 52px;
+}
+.fi-inline .fi-item img {
+  filter: grayscale(1) opacity(0.7);
+}
+.fi-inline .fi-invert img {
+  filter: invert(82%) grayscale(1) opacity(0.7);
+}
+.fi-inline .fi-word {
+  color: #6a6a6a;
+  font-size: 24px;
+}
+@media (max-width: 767px) {
+  .fi-inline {
+    display: block;
+    padding: 22px 0 18px;
+  }
+  .fi-inline .fi-eyebrow {
+    margin-bottom: 10px;
+    padding-left: 20px;
+    text-align: left;
+  }
+  .fi-inline .fi-item {
+    width: 120px;
+    height: 46px;
+  }
+}

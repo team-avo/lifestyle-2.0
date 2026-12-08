@@ -1,4 +1,5 @@
 import "@/styles/pages/do-you-need-an-intervention.css";
+import "@/styles/components/guide-banner.css";
 import { Gap } from "@/components/primitives/Gap";
 import { DnaQuiz } from "@/components/sections/DnaQuiz";
 import { seo } from "@/lib/seo";

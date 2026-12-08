@@ -1,7 +1,8 @@
 # Lifestyle Interventions, Rebuild (lifestyle-2.0)
 
-Rebuild of lifestyleinterventions.com in Next.js 15 + TypeScript, matched to the
-live WordPress site page by page: same URLs, copy, layout, fonts and SEO tags.
+Rebuild of lifestyleinterventions.com in Next.js 15 + TypeScript: same URLs,
+copy, fonts and SEO tags as the live WordPress site. Page bodies match the live
+layout. The header, page banners and homepage have their own newer design.
 [ARCHITECTURE.md](./ARCHITECTURE.md) is the original plan. Where it differs from
 the code (it describes a shared Tailwind design system), trust the code.
 
@@ -30,6 +31,7 @@ components/
   sections/          forms, quizzes, blog, shared page sections
   primitives/        buttons, icons
 styles/
+  tokens.css         colors, fonts and gutter for the newer design (--ui-*)
   base.css           site-wide defaults, in the live theme's order
   pages/             one stylesheet per page or page family
   components/        styles for shared sections
@@ -39,6 +41,13 @@ data/
   assessments.ts     quiz questions, scoring and result text
 lib/wp.ts            WordPress client
 ```
+
+### Page banners
+
+Text never sits on a photo. `components/sections/PageHero.tsx` puts the title on
+navy with the photo beside it (below it on phones). Use `focus` to choose which
+part of the photo stays in view. The free guides and self-assessments use plain
+navy banners, styled in `styles/components/guide-banner.css`.
 
 ### Page families
 

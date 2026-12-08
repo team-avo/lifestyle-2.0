@@ -34,12 +34,9 @@ export function VideoCards({ videos }: { videos: Video[] }) {
           >
             <span className="vc-thumb" style={{ backgroundImage: `url(https://i.ytimg.com/vi/${v.id}/hqdefault.jpg)` }}>
               <span className="vc-play">
-                <svg width="64" height="46" viewBox="0 0 68 48" aria-hidden="true">
-                  <path
-                    d="M66.5 7.5a8 8 0 0 0-5.6-5.7C56 0 34 0 34 0S12 0 7.1 1.8A8 8 0 0 0 1.5 7.5C0 12.4 0 24 0 24s0 11.6 1.5 16.5a8 8 0 0 0 5.6 5.7C12 48 34 48 34 48s22 0 26.9-1.8a8 8 0 0 0 5.6-5.7C68 35.6 68 24 68 24s0-11.6-1.5-16.5z"
-                    fill="#f00"
-                  />
-                  <path d="M27 34l18-10-18-10z" fill="#fff" />
+                <svg width="60" height="60" viewBox="0 0 60 60" aria-hidden="true">
+                  <circle cx="30" cy="30" r="30" fill="#fff" />
+                  <path d="M25 20.5v19L40.5 30z" fill="#1f3742" />
                 </svg>
               </span>
             </span>
